@@ -27,7 +27,7 @@ woodpecker-cli = "github:woodpecker-ci/woodpecker"
 [tools]
 1password                     = "2.42"
 copier                        = "9.19"
-cue                           = "0.17.1"
+cue                           = "0.18.0"
 fd                            = "10.5"
 fnox                          = "1.50"
 go                            = "1.27"
