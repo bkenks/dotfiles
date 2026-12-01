@@ -31,7 +31,7 @@
   sync        = { provider = "sync", value = "fnox-age-batch-v1:YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSBRVW15N2hKN3BXR2VQOGsrL0laUDdtajgvRXRkdTVtOUszdlZHbnNFSlNnCnM0SEloWm5uOFhjd3U2N01xMXdsTWNKN0ZsdDdMSFFnM1JOd0dZd3lDV1UKLT4gZ31ueWFHb0otZ3JlYXNlIEF2QTE9Nisga0d3KSBmP0Q1ZUguMCBkfl0nQnV5fQpXZC9MOHNvWWRSaHdHSjRxS256aS9zMER2ZzFaWnZiM0hSMHRsdjZyajFWTGR5dW93NTAKLS0tIGtsdzNzb1RWOWFWRGVER0pDL2FGUE42MGhYampsR1NPaDIzV2RabUY1U28K2/PFm2DJks400Hv1gDcr4MYAC0BUXnDhLbDkhn1y+04aBWtwScSjiT/+fy83waJRzQwpcOj/jx3L7Kf84r9/FvE8vcPJVFH509u0AA==:Jj7jp0H5lGzpe3l2BjjdUXFUnFSK96GMgCq2O8rKkbZHOKrE5yYC7VZGhMcxmBTfX4PagKNh7b5WTSPnmR9ohoJnnNc=" }
   value       = "github.pat/token"
 
-  [profiles.pangolin.secrets.PANGOLIN_API_KEY]
+  [secrets.PANGOLIN_API_KEY]
   description = "Personal Pangolin API Key"
   provider    = "op:personal:credential"
   value       = "pangolin.personal/credential"
