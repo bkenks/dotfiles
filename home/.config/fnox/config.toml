@@ -2,8 +2,6 @@
 
 [daemon]
 enabled               = true
-socket_scope          = "user"   # one daemon shared by every shell, not one per context
-share_across_commands = true     # reuse cached values across commands
 idle_timeout          = "24h"    # the daemon exits when idle, which drops the cache
 # leave cache_ttl / max_cache_ttl unset → cached values never expire
 
