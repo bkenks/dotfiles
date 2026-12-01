@@ -6,7 +6,7 @@ idle_timeout          = "24h"    # the daemon exits when idle, which drops the c
 
 [mcp]
 tools = ["exec"]
-secrets = [""]
+secrets =  ["GITHUB_TOKEN", "PANGOLIN_API_KEY"]
 
 [providers]
   [providers.sync]
