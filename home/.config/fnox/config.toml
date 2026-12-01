@@ -42,23 +42,25 @@ tools   = ["exec"]
   description = "Github PAT"
   provider    = "op:personal:credential"
   value       = "github.pat/token"
-sync = { provider = "sync", value = "fnox-age-batch-v1:YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSBaTlM5Q2Q3bUxnWE5nUkNyMmtIUTF5aEdJOGJ1WU00MzArR1V5Z2RqeUdFCkc0TFJsL09wU1Ivc0ZEQTdxZC81S3ErYmp5cllSSHVWeElEYXBETldoS0UKLT4ganQ6YmwrRi1ncmVhc2UgKiJtLXpXClExOHhuS3dwUzROY3FoWFFIaDdnTk9kQzA4WVJxOFZVdEdqTAotLS0gdHdGS2RhMUtqYXNIMTRweWE0cTgyNmVRWkRlTVRjTlkyQUJqZnJpM21OUQo3GCpgamLqDIiCJ6co1/zDl0PUpFbAu9blYaN1UrCUBLJDLu+/ZMDaTbC8gnYh0njAuuUdA/3HhmfclupVB9znKtRV/J6Zp5fEWI4O:WbdTywL5TxY1UBm09G1fmCBuboK/nsk3cyOOcsiJzkEhfa8SqHe+BEVx66PLULaIDrKgzMRwbpoMNM3O+JWyVoZoG7s=" }
+sync = { provider = "sync", value = "fnox-age-batch-v1:YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSBTSFZMQU5yS00yK2lIalVWZDlDL1lWa0UvRDh6N2I0aU1BUTk3UTV6Q2lvCjFPSHh5L0QzVm4xdTZFYjFxTVZ1QXdISDYxWkFsN2w2T1RrMzR2dDkvQ28KLT4gL3dQfUp3Q2UtZ3JlYXNlIHw3IF05YEQKSHgweHJhRHh4MjJKSFZaQXVmdHdaMjh2c2lldXRBTW1EdE5mUURNCi0tLSAvNHZ2QU1WUW9pbUZIallsVHV3QldDV3BaU0QwMTdpOENDZldvS0lGN0tBCtxfFZW0VUPgwOdl+jOkzhw3e85EDLggs/N12sHTtx2fwJlA0IWCiyJQMNxiweWRN+cmqSNdNQtBMd9AdapHW4Thv36/hYwG9YBwLqA=:n//vcABowNj9+esa3Pdrm02w0vLRMW3XXLl50oKNVPHuXOxU8lpUroGlmjlxBS9DF36pCVodm39SJqEJYVDxeXlhODM=" }
 
   [secrets.PANGOLIN_API_KEY]
   description = "Personal Pangolin API Key"
   provider    = "op:personal:credential"
   value       = "pangolin.personal/credential"
-sync = { provider = "sync", value = "fnox-age-batch-v1:YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSBaTlM5Q2Q3bUxnWE5nUkNyMmtIUTF5aEdJOGJ1WU00MzArR1V5Z2RqeUdFCkc0TFJsL09wU1Ivc0ZEQTdxZC81S3ErYmp5cllSSHVWeElEYXBETldoS0UKLT4ganQ6YmwrRi1ncmVhc2UgKiJtLXpXClExOHhuS3dwUzROY3FoWFFIaDdnTk9kQzA4WVJxOFZVdEdqTAotLS0gdHdGS2RhMUtqYXNIMTRweWE0cTgyNmVRWkRlTVRjTlkyQUJqZnJpM21OUQo3GCpgamLqDIiCJ6co1/zDl0PUpFbAu9blYaN1UrCUBLJDLu+/ZMDaTbC8gnYh0njAuuUdA/3HhmfclupVB9znKtRV/J6Zp5fEWI4O:5HGrUJYtqBN9pAbE25wh9JwpnjUn8Qwh4W+L+b3FSo8jexUJXoAsPonuX9NAkjdnNO3KSPUuCp5C8Cqffb+TdLBgbht4IEY4rsx5QmTY3y7chaQd" }
+sync = { provider = "sync", value = "fnox-age-batch-v1:YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSBTSFZMQU5yS00yK2lIalVWZDlDL1lWa0UvRDh6N2I0aU1BUTk3UTV6Q2lvCjFPSHh5L0QzVm4xdTZFYjFxTVZ1QXdISDYxWkFsN2w2T1RrMzR2dDkvQ28KLT4gL3dQfUp3Q2UtZ3JlYXNlIHw3IF05YEQKSHgweHJhRHh4MjJKSFZaQXVmdHdaMjh2c2lldXRBTW1EdE5mUURNCi0tLSAvNHZ2QU1WUW9pbUZIallsVHV3QldDV3BaU0QwMTdpOENDZldvS0lGN0tBCtxfFZW0VUPgwOdl+jOkzhw3e85EDLggs/N12sHTtx2fwJlA0IWCiyJQMNxiweWRN+cmqSNdNQtBMd9AdapHW4Thv36/hYwG9YBwLqA=:V9rQq7U7UCxi8iECixnUVOUgf99ugvS6q2Vkof+HkaJUBYkzfXhaOAf79MnqYld+UlwstiVPuS5tooQLkCaW2dmchEAqT/JdEaofwUe/XyMWuuCl" }
 
   [secrets.KOMODO_API_KEY]
   description = "Komodo API key (komodo MCP)"
   provider    = "op:ktbs:infra"
   value       = "komodo.mcp/KOMODO_API_KEY"
+sync = { provider = "sync", value = "fnox-age-batch-v1:YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSBTSFZMQU5yS00yK2lIalVWZDlDL1lWa0UvRDh6N2I0aU1BUTk3UTV6Q2lvCjFPSHh5L0QzVm4xdTZFYjFxTVZ1QXdISDYxWkFsN2w2T1RrMzR2dDkvQ28KLT4gL3dQfUp3Q2UtZ3JlYXNlIHw3IF05YEQKSHgweHJhRHh4MjJKSFZaQXVmdHdaMjh2c2lldXRBTW1EdE5mUURNCi0tLSAvNHZ2QU1WUW9pbUZIallsVHV3QldDV3BaU0QwMTdpOENDZldvS0lGN0tBCtxfFZW0VUPgwOdl+jOkzhw3e85EDLggs/N12sHTtx2fwJlA0IWCiyJQMNxiweWRN+cmqSNdNQtBMd9AdapHW4Thv36/hYwG9YBwLqA=:nW1Cs+o97Lc9FsK/vTVDBEdPAP7sNY9L0yPJVE38v9x80NcLGyB6VUnhwcKxix38s1PEknDIetpgwMTqZPa10zvKa8KAN9U9" }
 
   [secrets.KOMODO_API_SECRET]
   description = "Komodo API secret (komodo MCP)"
   provider    = "op:ktbs:infra"
   value       = "komodo.mcp/KOMODO_API_SECRET"
+sync = { provider = "sync", value = "fnox-age-batch-v1:YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSBTSFZMQU5yS00yK2lIalVWZDlDL1lWa0UvRDh6N2I0aU1BUTk3UTV6Q2lvCjFPSHh5L0QzVm4xdTZFYjFxTVZ1QXdISDYxWkFsN2w2T1RrMzR2dDkvQ28KLT4gL3dQfUp3Q2UtZ3JlYXNlIHw3IF05YEQKSHgweHJhRHh4MjJKSFZaQXVmdHdaMjh2c2lldXRBTW1EdE5mUURNCi0tLSAvNHZ2QU1WUW9pbUZIallsVHV3QldDV3BaU0QwMTdpOENDZldvS0lGN0tBCtxfFZW0VUPgwOdl+jOkzhw3e85EDLggs/N12sHTtx2fwJlA0IWCiyJQMNxiweWRN+cmqSNdNQtBMd9AdapHW4Thv36/hYwG9YBwLqA=:D2sTDTxoXN2qS/a8i3DetxxUmtSLB33yl0gzMVZ0cIjL/Sd8E8ukR1PEY6y9rbTtfqGF5WgOB0oUamKt7CZ4nZEK4RSBdeLG" }
 
 [profiles.backblaze]
   [profiles.backblaze.secrets.B2_APPLICATION_KEY_ID]
