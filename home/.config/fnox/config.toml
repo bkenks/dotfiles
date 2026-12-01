@@ -1,5 +1,6 @@
 #:schema https://fnox.jdx.dev/schema.json
 
+[daemon]
 
 
 [providers]
