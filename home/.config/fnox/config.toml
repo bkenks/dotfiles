@@ -33,7 +33,8 @@
 
 [profiles.pangolin]
   [profiles.pangolin.secrets.PANGOLIN_API_KEY]
-  description = "Pangolin API Key"
+  description = "Personal Pangolin API Key"
+  
 
 [profiles.backblaze]
   [profiles.backblaze.secrets.B2_APPLICATION_KEY_ID]
