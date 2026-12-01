@@ -22,6 +22,11 @@ tools   = ["exec"]
   account = "ktbsoft.1password.com"
   type    = "1password"
   vault   = "credential"
+  
+  [providers."op:ktbs:infra"]
+  account = "ktbsoft.1password.com"
+  type    = "1password"
+  vault   = "infra"
 
   [providers."op:personal:credential"]
   account = "my.1password.com"
