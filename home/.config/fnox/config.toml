@@ -35,6 +35,7 @@
   [profiles.pangolin.secrets.PANGOLIN_API_KEY]
   description = "Personal Pangolin API Key"
   provider = "op:personal:credential"
+  value = "op://credential/pangolin.personal/credential"
 
 [profiles.backblaze]
   [profiles.backblaze.secrets.B2_APPLICATION_KEY_ID]
