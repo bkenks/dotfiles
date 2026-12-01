@@ -43,6 +43,16 @@ tools   = ["exec"]
   provider    = "op:personal:credential"
   value       = "pangolin.personal/credential"
 
+  [secrets.KOMODO_API_KEY]
+  description = "Komodo API key (komodo MCP)"
+  provider    = "op:personal:credential"
+  value       = "komodo.mcp/api_key"
+
+  [secrets.KOMODO_API_SECRET]
+  description = "Komodo API secret (komodo MCP)"
+  provider    = "op:personal:credential"
+  value       = "komodo.mcp/api_secret"
+
 [profiles.backblaze]
   [profiles.backblaze.secrets.B2_APPLICATION_KEY_ID]
   description = "Backblaze ID"
