@@ -32,6 +32,7 @@
   value       = "github.pat/token"
 
 [profiles.pangolin]
+  [profiles.pangolin.secrets.PANGOLIN_API_KEY]
   
 
 [profiles.backblaze]
