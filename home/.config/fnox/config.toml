@@ -28,13 +28,14 @@
   [secrets.GITHUB_TOKEN]
   description = "Github PAT"
   provider    = "op:personal:credential"
-  sync        = { provider = "sync", value = "fnox-age-batch-v1:YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSBRVW15N2hKN3BXR2VQOGsrL0laUDdtajgvRXRkdTVtOUszdlZHbnNFSlNnCnM0SEloWm5uOFhjd3U2N01xMXdsTWNKN0ZsdDdMSFFnM1JOd0dZd3lDV1UKLT4gZ31ueWFHb0otZ3JlYXNlIEF2QTE9Nisga0d3KSBmP0Q1ZUguMCBkfl0nQnV5fQpXZC9MOHNvWWRSaHdHSjRxS256aS9zMER2ZzFaWnZiM0hSMHRsdjZyajFWTGR5dW93NTAKLS0tIGtsdzNzb1RWOWFWRGVER0pDL2FGUE42MGhYampsR1NPaDIzV2RabUY1U28K2/PFm2DJks400Hv1gDcr4MYAC0BUXnDhLbDkhn1y+04aBWtwScSjiT/+fy83waJRzQwpcOj/jx3L7Kf84r9/FvE8vcPJVFH509u0AA==:Jj7jp0H5lGzpe3l2BjjdUXFUnFSK96GMgCq2O8rKkbZHOKrE5yYC7VZGhMcxmBTfX4PagKNh7b5WTSPnmR9ohoJnnNc=" }
+  sync        = { provider = "sync", value = "fnox-age-batch-v1:YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSA2ZVhudERnTzdjenV0b21UY2pFMDl0RlJkUHBDQUFtMGFxYjVMcjduc2h3CkY5MndXRUdCbXE2UmdNbGFXajFjNFRQZmtacUFFa1RYa0ZqVkp2SU5WOGMKLT4gMmFmRS1ncmVhc2UgVDMgQGtqPCBtUStYMmYrIyBhWQpOVXhCRTN5N1BwVFI4NlpRcXNCY29BMFRQNjhLNll4RkNXcnZVa0NNQUpRZjBxVFU3ZFV4MzZLRzNKWWNZblFhCkwvd1pjbmRmOGFBMmN0QWFtaU5jNDAzeAotLS0gTWdMNHdBeHk2K1NSbFkwajMybUJxMjZJaXZmUzdsMUU0eEE5MTFxRWpXZwpgJ57sXbFhlQTh8fiRklP7k+MN63NSfA64ThNIqN6DxUPuO4nYAbfiADLe9rt88MKnob+cCsNgZGnPCZFzShCX9VSr2NemTnqSZNc+:nFsQeiU/Zk/yLwE0hDL2Q6iq746fwl7XPJTWbUkRG6tP/arfWE1OOpxnbTAc0rC8EmscHncP+BtVVtx6JdS7H3653+w=" }
   value       = "github.pat/token"
 
   [secrets.PANGOLIN_API_KEY]
   description = "Personal Pangolin API Key"
   provider    = "op:personal:credential"
   value       = "pangolin.personal/credential"
+sync = { provider = "sync", value = "fnox-age-batch-v1:YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSA2ZVhudERnTzdjenV0b21UY2pFMDl0RlJkUHBDQUFtMGFxYjVMcjduc2h3CkY5MndXRUdCbXE2UmdNbGFXajFjNFRQZmtacUFFa1RYa0ZqVkp2SU5WOGMKLT4gMmFmRS1ncmVhc2UgVDMgQGtqPCBtUStYMmYrIyBhWQpOVXhCRTN5N1BwVFI4NlpRcXNCY29BMFRQNjhLNll4RkNXcnZVa0NNQUpRZjBxVFU3ZFV4MzZLRzNKWWNZblFhCkwvd1pjbmRmOGFBMmN0QWFtaU5jNDAzeAotLS0gTWdMNHdBeHk2K1NSbFkwajMybUJxMjZJaXZmUzdsMUU0eEE5MTFxRWpXZwpgJ57sXbFhlQTh8fiRklP7k+MN63NSfA64ThNIqN6DxUPuO4nYAbfiADLe9rt88MKnob+cCsNgZGnPCZFzShCX9VSr2NemTnqSZNc+:zPqWrsF26u1fsspLLr/+t87vAPapKOYjz4glCcvaIY1/dtErfqmorE9htAqLhzQvuQQvZhld+C4YG9gZ+0dhLkr4EwiIBvPlGIi9593iTvSiBgn/" }
 
 [profiles.backblaze]
   [profiles.backblaze.secrets.B2_APPLICATION_KEY_ID]
