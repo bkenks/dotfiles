@@ -37,11 +37,13 @@ tools   = ["exec"]
   description = "Github PAT"
   provider    = "op:personal:credential"
   value       = "github.pat/token"
+sync = { provider = "sync", value = "fnox-age-batch-v1:YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSBNMjVoTGloZTM1V3lDdW5mbVlkMXBVTXVnYzg5Yno3dEwrZW9TRWQydURNCnFyRUhDK3lWajJLK0ZxcHFmMWpkSW9qMFl0QXA2eXl5WFV2RlFkOG1ja0UKLT4gWy1ncmVhc2UgXUkKCi0tLSBhMUovSTNNUnEwUUdEZVZFd3NqT1VqdGozS013c2xrdVFJUkxLLy9qUjlBCqPVdsFfm4tNv9JfWbDJm9X3fLkgFD2pBzhS+rY1tL2beO5r3yeNvJs2VJH9LT11l8+v63X74YE71L2acr3wY4YcvTVlZhbV3zj3FMU=:6Os0qecYnYTxL2jt/+o2TU0G0a7M+//5/x00/oCAcDnQHPhOOpT0ld5rSYUZn/xR9oIPNwUpPWP4qjI4RWiO3KLWzUo=" }
 
   [secrets.PANGOLIN_API_KEY]
   description = "Personal Pangolin API Key"
   provider    = "op:personal:credential"
   value       = "pangolin.personal/credential"
+sync = { provider = "sync", value = "fnox-age-batch-v1:YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSBNMjVoTGloZTM1V3lDdW5mbVlkMXBVTXVnYzg5Yno3dEwrZW9TRWQydURNCnFyRUhDK3lWajJLK0ZxcHFmMWpkSW9qMFl0QXA2eXl5WFV2RlFkOG1ja0UKLT4gWy1ncmVhc2UgXUkKCi0tLSBhMUovSTNNUnEwUUdEZVZFd3NqT1VqdGozS013c2xrdVFJUkxLLy9qUjlBCqPVdsFfm4tNv9JfWbDJm9X3fLkgFD2pBzhS+rY1tL2beO5r3yeNvJs2VJH9LT11l8+v63X74YE71L2acr3wY4YcvTVlZhbV3zj3FMU=:VVG4QhM4bLIoagsdLE1MBpjmQ9GAuw2vifWcKh93Hze0IUMC3QWu5Wpo4P9/XqbT4fba7M1Juk9+7FPjzftc0GIOAX3caa6PtW6urebsDqkoYoSM" }
 
   [secrets.KOMODO_API_KEY]
   description = "Komodo API key (komodo MCP)"
