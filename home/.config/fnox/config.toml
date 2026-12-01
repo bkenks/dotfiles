@@ -31,6 +31,8 @@
   sync        = { provider = "sync", value = "fnox-age-batch-v1:YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSBVWXlEVE9ib0VNZFFqTHRTUW1JN1Y5RmtDQ21jdWxvTmpaVkx1Yklxc1QwClVpWnhzcXNqZlptclMvTkpDVDNSa3NWeVl4MVhpZ0VqM2w2bW45V21McUEKLT4gYCFOMyIkMS1ncmVhc2UgJnQlaj9QIG8tSiBccGx8Ck53TWdYdFRLUlVleTVRQkpWYXFSdStuSTlrQW9oZ003SWNPTW1aaFlxSkxZS1p5MVRDQ041UXE3N2t3WVhWNy8KOTAxMjE2NnM0Q2xTUGpwbWYvb24wVWhJZmxscXRLS0pzQUdsdncKLS0tIElqZXZweldDMWpQVWd1VHRwSVpleHBEd1prZThnT3ZKMkloTHVKSXlIVGMKd06qf8Yod9FJHjxlBBi9LUDKCyYjiQqcoev/LqwLNDWy6GiNUR2eMJdiVijh/jtCbwxspEJIbr12q+yRikfTnK3o8sfKBcmf5NnsvQ==:ArCXCQH31Z5HOQw4ib2a5BN5OiBrwlWfmItO9TYn5JGFTQzBYBKY4lijtOdrdzuxIgFkA7jxb7rXwppzV9FdaAQEDj0=" }
   value       = "github.pat/token"
 
+  
+
 [profiles.backblaze]
   [profiles.backblaze.secrets.B2_APPLICATION_KEY_ID]
   description = "Backblaze ID"
