@@ -176,4 +176,4 @@ exclude = [
 
 [tasks."fnox:sync:global"]
 description = "Sync global secrets locally via Fnox"
-run = ""
+run = "fnox sync --provider sync "
