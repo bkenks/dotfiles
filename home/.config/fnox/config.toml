@@ -5,7 +5,7 @@ enabled               = true
 idle_timeout          = "24h"    # the daemon exits when idle, which drops the cache
 
 [mcp]
-
+tools = []
 
 [providers]
   [providers.sync]
