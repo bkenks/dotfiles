@@ -174,4 +174,4 @@ exclude = [
 
 "~/.ssh/config/op-hosts" = { template = "tera", block = '{{ read_file(path=vars.pathdir_snippets ~ "/1password-hosts") }}' }
 
-[tasks]
+[tasks.""]
