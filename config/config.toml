@@ -173,3 +173,4 @@ exclude = [
 "~/.zshrc/vi-edit"    = { template = "tera", block = '{{ read_file(path=vars.pathdir_snippets ~ "/vi-edit.sh") }}' }
 
 "~/.ssh/config/op-hosts" = { template = "tera", block = '{{ read_file(path=vars.pathdir_snippets ~ "/1password-hosts") }}' }
+
