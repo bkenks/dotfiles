@@ -58,7 +58,7 @@ sync = { provider = "sync", value = "fnox-age-batch-v1:YWdlLWVuY3J5cHRpb24ub3JnL
   [secrets.KOMODO_API_SECRET]
   description = "Komodo API secret (komodo MCP)"
   provider    = "op:ktbs:infra"
-  value       = "komodo.mcp/api_secret"
+  value       = "komodo.mcp/KOMODO_API_SECRET"
 
 [profiles.backblaze]
   [profiles.backblaze.secrets.B2_APPLICATION_KEY_ID]
