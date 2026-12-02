@@ -13,7 +13,7 @@
                                     "key_code": "x",
                                     "modifiers": { "mandatory": ["control", "option", "shift", "command"] }
                                 },
-                                "to": [{ "shell_command": "osascript -e 'tell application \"System Events\" to set f to name of first process whose frontmost is true' -e 'if f is \"kitty\" then' -e 'tell application \"System Events\" to set visible of process \"kitty\" to false' -e 'else' -e 'tell application \"kitty\" to activate' -e 'end if'" }],
+                                "to": [{ "shell_command": "cd $HOME && /Applications/kitty.app/Contents/MacOS/kitten quick-access-terminal --detach" }],
                                 "type": "basic"
                             },
                             {
