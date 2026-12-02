@@ -1,3 +1,12 @@
+nopad() {
+  [[ -n $KITTY_WINDOW_ID ]] && kitten @ set-spacing padding=0
+  "$@"
+  [[ -n $KITTY_WINDOW_ID ]] && kitten @ set-spacing padding=default
+}
+
+alias fresh='nopad fresh'
+
+
 # ── Quick Actions ──────────────────────
 alias reload='exec "$SHELL" -l'
 alias c='clear'
