@@ -6,6 +6,27 @@
             "complex_modifications": {
                 "rules": [
                     {
+                        "description": "Kitty quick-access terminals",
+                        "manipulators": [
+                            {
+                                "from": {
+                                    "key_code": "t",
+                                    "modifiers": { "mandatory": ["control", "option", "shift", "command"] }
+                                },
+                                "to": [{ "shell_command": "/Applications/kitty.app/Contents/MacOS/kitten quick-access-terminal --detach" }],
+                                "type": "basic"
+                            },
+                            {
+                                "from": {
+                                    "key_code": "r",
+                                    "modifiers": { "mandatory": ["control", "option", "shift", "command"] }
+                                },
+                                "to": [{ "shell_command": "/Applications/kitty.app/Contents/MacOS/kitten quick-access-terminal --detach --instance-group gitkeeper $HOME/.local/share/mise/installs/github-bkenks-gitkeeper/latest/gitkeeper" }],
+                                "type": "basic"
+                            }
+                        ]
+                    },
+                    {
                         "description": "Caps Lock to Hyper (⌘⌃⌥⇧)",
                         "manipulators": [
                             {
