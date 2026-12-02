@@ -167,10 +167,7 @@ exclude = [
 
 # --- ~/.zshrc: blocks from dotfiles-snippets/ ----------------------------------
 "~/.zshrc/alias"      = { template = "tera", block = '{{ read_file(path=vars.pathdir_snippets ~ "/alias.sh") }}' }
-"~/.zshrc/db"         = { template = "tera", block = '{{ read_file(path=vars.pathdir_snippets ~ "/db.sh") }}' }
 "~/.zshrc/editors"    = { template = "tera", block = '{{ read_file(path=vars.pathdir_snippets ~ "/editors.zsh") }}' }
-
-"~/.ssh/config/op-hosts" = { template = "tera", block = '{{ read_file(path=vars.pathdir_snippets ~ "/1password-hosts") }}' }
 
 [tasks."fnox:sync:global"]
 description = "Sync global secrets locally via Fnox"
