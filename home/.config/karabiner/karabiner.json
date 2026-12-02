@@ -21,7 +21,7 @@
                                     "key_code": "c",
                                     "modifiers": { "mandatory": ["control", "option", "shift", "command"] }
                                 },
-                                "to": [{ "shell_command": "cd $HOME && /Applications/kitty.app/Contents/MacOS/kitten quick-access-terminal --detach --instance-group gitkeeper $HOME/.local/share/mise/installs/github-bkenks-gitkeeper/latest/gitkeeper" }],
+                                "to": [{ "shell_command": "cd $HOME && /Applications/kitty.app/Contents/MacOS/kitten quick-access-terminal --detach --instance-group git --config $HOME/.config/kitty/qat-git.conf $HOME/.local/share/mise/installs/github-bkenks-gitkeeper/latest/gitkeeper" }],
                                 "type": "basic"
                             }
                         ]
