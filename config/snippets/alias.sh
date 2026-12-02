@@ -14,7 +14,8 @@ alias cpt='pbcopy'
 alias cpd='pwd | pbcopy'
 alias lssh="lazyssh"
 alias lg='lazygit'
-alias econf='"$EDITOR" ~/.config'
+alias econf='fresh ~/.config'
+alias essh='fresh ~/.ssh'
 # ── end Quick Actions ──────────────────
 
 
