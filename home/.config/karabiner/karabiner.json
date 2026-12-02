@@ -13,7 +13,7 @@
                                     "key_code": "t",
                                     "modifiers": { "mandatory": ["control", "option", "shift", "command"] }
                                 },
-                                "to": [{ "shell_command": "/Applications/kitty.app/Contents/MacOS/kitten quick-access-terminal --detach" }],
+                                "to": [{ "shell_command": "cd $HOME && /Applications/kitty.app/Contents/MacOS/kitten quick-access-terminal --detach" }],
                                 "type": "basic"
                             },
                             {
@@ -21,7 +21,7 @@
                                     "key_code": "r",
                                     "modifiers": { "mandatory": ["control", "option", "shift", "command"] }
                                 },
-                                "to": [{ "shell_command": "/Applications/kitty.app/Contents/MacOS/kitten quick-access-terminal --detach --instance-group gitkeeper $HOME/.local/share/mise/installs/github-bkenks-gitkeeper/latest/gitkeeper" }],
+                                "to": [{ "shell_command": "cd $HOME && /Applications/kitty.app/Contents/MacOS/kitten quick-access-terminal --detach --instance-group gitkeeper $HOME/.local/share/mise/installs/github-bkenks-gitkeeper/latest/gitkeeper" }],
                                 "type": "basic"
                             }
                         ]
