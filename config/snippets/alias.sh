@@ -4,6 +4,7 @@ alias c='clear'
 alias cpt='pbcopy'
 alias cpd='pwd | pbcopy'
 alias lssh="lazyssh"
+alias lg='lazygit'
 # ── end Quick Actions ──────────────────
 
 
