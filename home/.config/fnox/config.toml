@@ -62,6 +62,18 @@ sync = { provider = "sync", value = "fnox-age-batch-v1:YWdlLWVuY3J5cHRpb24ub3JnL
   value       = "komodo.mcp/KOMODO_API_SECRET"
 sync = { provider = "sync", value = "fnox-age-batch-v1:YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSBTSFZMQU5yS00yK2lIalVWZDlDL1lWa0UvRDh6N2I0aU1BUTk3UTV6Q2lvCjFPSHh5L0QzVm4xdTZFYjFxTVZ1QXdISDYxWkFsN2w2T1RrMzR2dDkvQ28KLT4gL3dQfUp3Q2UtZ3JlYXNlIHw3IF05YEQKSHgweHJhRHh4MjJKSFZaQXVmdHdaMjh2c2lldXRBTW1EdE5mUURNCi0tLSAvNHZ2QU1WUW9pbUZIallsVHV3QldDV3BaU0QwMTdpOENDZldvS0lGN0tBCtxfFZW0VUPgwOdl+jOkzhw3e85EDLggs/N12sHTtx2fwJlA0IWCiyJQMNxiweWRN+cmqSNdNQtBMd9AdapHW4Thv36/hYwG9YBwLqA=:D2sTDTxoXN2qS/a8i3DetxxUmtSLB33yl0gzMVZ0cIjL/Sd8E8ukR1PEY6y9rbTtfqGF5WgOB0oUamKt7CZ4nZEK4RSBdeLG" }
 
+  [secrets.KOMODO_CLI_KEY]
+  description = "Komodo CLI key"
+  provider    = "op:ktbs:infra"
+  value       = "komodo.mcp/KOMODO_API_KEY"
+sync = { provider = "sync", value = "fnox-age-batch-v1:YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSBTSFZMQU5yS00yK2lIalVWZDlDL1lWa0UvRDh6N2I0aU1BUTk3UTV6Q2lvCjFPSHh5L0QzVm4xdTZFYjFxTVZ1QXdISDYxWkFsN2w2T1RrMzR2dDkvQ28KLT4gL3dQfUp3Q2UtZ3JlYXNlIHw3IF05YEQKSHgweHJhRHh4MjJKSFZaQXVmdHdaMjh2c2lldXRBTW1EdE5mUURNCi0tLSAvNHZ2QU1WUW9pbUZIallsVHV3QldDV3BaU0QwMTdpOENDZldvS0lGN0tBCtxfFZW0VUPgwOdl+jOkzhw3e85EDLggs/N12sHTtx2fwJlA0IWCiyJQMNxiweWRN+cmqSNdNQtBMd9AdapHW4Thv36/hYwG9YBwLqA=:nW1Cs+o97Lc9FsK/vTVDBEdPAP7sNY9L0yPJVE38v9x80NcLGyB6VUnhwcKxix38s1PEknDIetpgwMTqZPa10zvKa8KAN9U9" }
+
+  [secrets.KOMODO_CLI_SECRET]
+  description = "Komodo CLI secret"
+  provider    = "op:ktbs:infra"
+  value       = "komodo.mcp/KOMODO_API_SECRET"
+sync = { provider = "sync", value = "fnox-age-batch-v1:YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSBTSFZMQU5yS00yK2lIalVWZDlDL1lWa0UvRDh6N2I0aU1BUTk3UTV6Q2lvCjFPSHh5L0QzVm4xdTZFYjFxTVZ1QXdISDYxWkFsN2w2T1RrMzR2dDkvQ28KLT4gL3dQfUp3Q2UtZ3JlYXNlIHw3IF05YEQKSHgweHJhRHh4MjJKSFZaQXVmdHdaMjh2c2lldXRBTW1EdE5mUURNCi0tLSAvNHZ2QU1WUW9pbUZIallsVHV3QldDV3BaU0QwMTdpOENDZldvS0lGN0tBCtxfFZW0VUPgwOdl+jOkzhw3e85EDLggs/N12sHTtx2fwJlA0IWCiyJQMNxiweWRN+cmqSNdNQtBMd9AdapHW4Thv36/hYwG9YBwLqA=:D2sTDTxoXN2qS/a8i3DetxxUmtSLB33yl0gzMVZ0cIjL/Sd8E8ukR1PEY6y9rbTtfqGF5WgOB0oUamKt7CZ4nZEK4RSBdeLG" }
+
 [profiles.backblaze]
   [profiles.backblaze.secrets.B2_APPLICATION_KEY_ID]
   description = "Backblaze ID"
