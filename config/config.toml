@@ -174,7 +174,7 @@ description = "Sync global secrets locally via Fnox"
 run = "fnox sync --provider sync -g -f"
 
 [tasks."op:sync"]
-dir ="{{ config_root }}"
+dir = "{{ config_root }}"
 run = '''
 
 '''
