@@ -8,7 +8,7 @@ alias fresh='nopad fresh'
 
 
 # ── Quick Actions ──────────────────────
-alias reload='exec "$SHELL" -l'
+alias r='exec "$SHELL" -l'
 alias c='clear'
 alias cpt='pbcopy'
 alias cpd='pwd | pbcopy'
