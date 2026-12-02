@@ -176,5 +176,5 @@ run = "fnox sync --provider sync -g -f"
 [tasks."op:sync"]
 dir = "{{ config_root }}"
 run = '''
-
+pwd
 '''
