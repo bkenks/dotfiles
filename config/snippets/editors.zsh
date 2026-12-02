@@ -1,7 +1,7 @@
 pager="ov"
 pager_fallback="less"
 
-editor="hx"
+editor="fresh"
 visual="codium"
 editor_all_fallback="vi"
 
