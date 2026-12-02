@@ -1,5 +1,6 @@
 {
     "global": { "show_in_menu_bar": false },
+    "machine_specific": { "krbn-d4b532d9-263d-4ad3-b73b-7a364826190f": { "external_editor_path": "/Applications/VSCodium.app" } },
     "profiles": [
         {
             "complex_modifications": {
