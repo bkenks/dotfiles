@@ -49,14 +49,14 @@ neovim                        = "latest"
 "github:bkenks/gitkeeper"     = { version = "latest", bin = "gitkeeper", minimum_release_age = "0h" }
 "go:github.com/bkenks/macfig" = { version = "latest", minimum_release_age = "0h" }
 "go:github.com/bkenks/cellar" = { version = "latest", minimum_release_age = "0h" }
-"go:github.com/bkenks/goot" = { version = "latest", minimum_release_age = "0h" }
+"go:github.com/bkenks/goot"   = { version = "latest", minimum_release_age = "0h" }
 "github:bkenks/gitdeck"       = { version = "latest", bin = "gitdeck", minimum_release_age = "0h" }
 uv                            = "0.13.0"
 python                        = "3.15"
-"pypi:trafilatura" = { version = "2.4.0", with = ["pysocks"] }
-"aqua:charmbracelet/freeze" = "latest"
-rust = "latest"
-gum = "latest"
+"pypi:trafilatura"            = { version = "2.4.0", with = ["pysocks"] }
+"aqua:charmbracelet/freeze"   = "latest"
+rust                          = "latest"
+gum                           = "latest"
 
 # ==============================================================================
 # Bootstrap: machine setup (shell, packages, macOS defaults, services)
@@ -168,8 +168,8 @@ exclude = [
 "~/.zshrc/starship"      = { block = 'eval "$(starship init zsh)"' }
 
 # --- ~/.zshrc: blocks from dotfiles-snippets/ ----------------------------------
-"~/.zshrc/functions"  = { template = "tera", block = '{{ read_file(path=vars.pathdir_snippets ~ "/functions.zsh") }}' }
-"~/.zshrc/editors"    = { template = "tera", block = '{{ read_file(path=vars.pathdir_snippets ~ "/editors.zsh") }}' }
+"~/.zshrc/functions" = { template = "tera", block = '{{ read_file(path=vars.pathdir_snippets ~ "/functions.zsh") }}' }
+"~/.zshrc/editors"   = { template = "tera", block = '{{ read_file(path=vars.pathdir_snippets ~ "/editors.zsh") }}' }
 
 # ==============================================================================
 # Shell aliases (set by `mise activate`)
@@ -177,7 +177,7 @@ exclude = [
 
 [shell_alias]
 # --- Quick Actions -------------------------------------------------------------
-fresh = "nopad fresh" # nopad() lives in snippets/functions.zsh
+fresh = "nopad fresh"                                    # nopad() lives in snippets/functions.zsh
 r     = 'exec "$SHELL" -l'
 c     = "clear"
 h     = "gum filter < $HISTFILE --height 20"
@@ -206,4 +206,4 @@ mbpp  = "mise bootstrap packages prune"
 
 [tasks."fnox:sync:global"]
 description = "Sync global secrets locally via Fnox"
-run = "fnox sync --provider sync -g -f"
+run         = "fnox sync --provider sync -g -f"
