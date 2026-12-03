@@ -168,8 +168,41 @@ exclude = [
 "~/.zshrc/starship"      = { block = 'eval "$(starship init zsh)"' }
 
 # --- ~/.zshrc: blocks from dotfiles-snippets/ ----------------------------------
-"~/.zshrc/alias"      = { template = "tera", block = '{{ read_file(path=vars.pathdir_snippets ~ "/alias.sh") }}' }
+"~/.zshrc/functions"  = { template = "tera", block = '{{ read_file(path=vars.pathdir_snippets ~ "/functions.zsh") }}' }
 "~/.zshrc/editors"    = { template = "tera", block = '{{ read_file(path=vars.pathdir_snippets ~ "/editors.zsh") }}' }
+
+# ==============================================================================
+# Shell aliases (set by `mise activate`)
+# ==============================================================================
+
+[shell_alias]
+# --- Quick Actions -------------------------------------------------------------
+fresh = "nopad fresh" # nopad() lives in snippets/functions.zsh
+r     = 'exec "$SHELL" -l'
+c     = "clear"
+h     = "gum filter < $HISTFILE --height 20"
+econf = "fresh ~/.config"
+essh  = "fresh ~/.ssh"
+hosts = 'SUDO_EDITOR="codium --wait" sudo -e /etc/hosts'
+
+# --- CLI Tools -----------------------------------------------------------------
+lssh    = "lazyssh"
+lg      = "lazygit"
+gk      = "gitkeeper"
+peck    = "woodpecker-cli"
+ghostty = "/Applications/Ghostty.app/Contents/MacOS/ghostty"
+
+clgen = 'export CLAUDE_CONFIG_DIR=~/.config/kclaude/general && echo "Claude Profile: General\n"'
+cldef = 'unset CLAUDE_CONFIG_DIR && echo "Claude Profile: Default\n"'
+
+m     = "mise"
+md    = "mise dotfiles"
+mda   = "mise dotfiles apply"
+mdar  = 'mise dotfiles apply && exec "$SHELL" -l'
+mb    = "mise bootstrap"
+mbp   = "mise bootstrap packages"
+mbpug = "mise bootstrap packages use -g"
+mbpp  = "mise bootstrap packages prune"
 
 [tasks."fnox:sync:global"]
 description = "Sync global secrets locally via Fnox"
