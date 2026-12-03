@@ -1,5 +1,4 @@
 #!/usr/bin/env bash
-#MISE description="Create a new git commit"
 set -euo pipefail
 
 # This script is used to write a conventional commit message.
