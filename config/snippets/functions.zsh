@@ -7,11 +7,12 @@ nopad() {
 
 _QPROMPT="You are a helpful, concise general assistant. Answer directly; no coding-agent behavior."
 
-# One-shot: prints the answer and exits, nothing saved
-q() {
-  (cd "$(mktemp -d)" && claude -p --no-session-persistence \
+function q {
+  mkdir -p ~/.qi
+  (cd ~/.qi && claude -p --no-session-persistence \
     --system-prompt "$_QPROMPT" --tools "" "$*")
 }
+alias q='noglob q'
 
 qi() {
   mkdir -p ~/.qi
