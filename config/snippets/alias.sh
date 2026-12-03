@@ -26,6 +26,8 @@ alias gk='gitkeeper'
 alias peck="woodpecker-cli"
 alias ghostty=/Applications/Ghostty.app/Contents/MacOS/ghostty
 
+alias clgen='export CLAUDE_CONFIG_DIR=~/.config/kclaude/general && echo "Claude Profile: General\n"'
+
 alias m='mise'
 alias md='mise dotfiles'
 alias mda='mise dotfiles apply'
