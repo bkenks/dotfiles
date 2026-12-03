@@ -48,7 +48,6 @@ worktrunk                     = "0.83"
 neovim                        = "latest"
 "github:bkenks/gitkeeper"     = { version = "latest", bin = "gitkeeper", minimum_release_age = "0h" }
 "go:github.com/bkenks/macfig" = { version = "latest", minimum_release_age = "0h" }
-"github.com/bkenks/macfig" = { version = "latest", minimum_release_age = "0h" }
 "go:github.com/bkenks/cellar" = { version = "latest", minimum_release_age = "0h" }
 "go:github.com/bkenks/goot" = { version = "latest", minimum_release_age = "0h" }
 "github:bkenks/gitdeck"       = { version = "latest", bin = "gitdeck", minimum_release_age = "0h" }
