@@ -5,4 +5,6 @@ nopad() {
   [[ -n $KITTY_WINDOW_ID ]] && kitten @ set-spacing padding=default
 }
 
-commit
+commit() {
+  
+}
