@@ -27,6 +27,7 @@ alias peck="woodpecker-cli"
 alias ghostty=/Applications/Ghostty.app/Contents/MacOS/ghostty
 
 alias clgen='export CLAUDE_CONFIG_DIR=~/.config/kclaude/general && echo "Claude Profile: General\n"'
+alias cldef='unset CLAUDE_CONFIG_DIR && echo "Claude Profile: Default\n"'
 
 alias m='mise'
 alias md='mise dotfiles'
