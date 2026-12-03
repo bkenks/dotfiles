@@ -12,7 +12,7 @@ alias r='exec "$SHELL" -l'
 alias c='clear'
 alias h='gum filter < $HISTFILE --height 20'
 
-alias fconf='fresh ~/.config'
+alias econf='fresh ~/.config'
 alias essh='fresh ~/.ssh'
 
 alias hosts='SUDO_EDITOR="codium --wait" sudo -e /etc/hosts'
