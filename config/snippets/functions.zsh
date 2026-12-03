@@ -10,7 +10,9 @@ _QPROMPT="You are a helpful, concise general assistant. Answer directly; no codi
 function q {
   mkdir -p ~/.qi
   (cd ~/.qi && claude -p --no-session-persistence \
-    --system-prompt "$_QPROMPT" --tools "" "$*")
+    --system-prompt "$_QPROMPT Current local time: $(date '+%A %Y-%m-%d %H:%M %Z')." \
+    --tools "WebSearch,WebFetch" --allowedTools "WebSearch,WebFetch" \
+    -- "$*")
 }
 alias q='noglob q'
 
