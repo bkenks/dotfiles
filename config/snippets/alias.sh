@@ -16,6 +16,7 @@ alias lssh="lazyssh"
 alias lg='lazygit'
 alias econf='fresh ~/.config'
 alias essh='fresh ~/.ssh'
+alias h='gum filter < $HISTFILE --height 20'
 # ── end Quick Actions ──────────────────
 
 
