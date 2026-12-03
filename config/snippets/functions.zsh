@@ -13,9 +13,9 @@ q() {
     --system-prompt "$_QPROMPT" --tools "" "$*")
 }
 
-# Interactive: lets you ask follow-ups, still not saved
 qi() {
-  (cd "$(mktemp -d)" && CLAUDE_CODE_SKIP_PROMPT_HISTORY=1 claude \
+  mkdir -p ~/.qi
+  (cd ~/.qi && CLAUDE_CODE_SKIP_PROMPT_HISTORY=1 CLAUDE_CODE_DISABLE_AUTO_MEMORY=1 claude \
     --system-prompt "$_QPROMPT" --tools "WebSearch,WebFetch" \
     --strict-mcp-config --disable-slash-commands --model sonnet)
 }
