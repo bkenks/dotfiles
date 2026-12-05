@@ -58,6 +58,7 @@ python                        = "3.15"
 rust                          = "latest"
 gum                           = "latest"
 tombi = "latest"
+"go:charm.land/glow/v3" = "latest"
 
 # ==============================================================================
 # Bootstrap: machine setup (shell, packages, macOS defaults, services)
