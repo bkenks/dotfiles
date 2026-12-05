@@ -204,6 +204,7 @@ mbp   = "mise bootstrap packages"
 mbpug = "mise bootstrap packages use -g"
 mbpp  = "mise bootstrap packages prune"
 ll = "ls -la"
+msa = "mise shell-alias"
 
 [tasks."fnox:sync:global"]
 description = "Sync global secrets locally via Fnox"
