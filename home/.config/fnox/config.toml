@@ -1,86 +1,85 @@
 #:schema https://fnox.jdx.dev/schema.json
 
 [daemon]
-enabled      = true
-idle_timeout = "24h" # the daemon exits when idle, which drops the cache
+enabled = true
+idle_timeout = "24h"  # the daemon exits when idle, which drops the cache
 
 [mcp]
 secrets = ["GITHUB_TOKEN", "PANGOLIN_API_KEY"]
-tools   = ["exec"]
+tools = ["exec"]
 
 [providers]
-  [providers.sync]
-  type = "age"
-  # private key
-  key_file = "~/.config/fnox/age.txt"
-  # public key
-  recipients = [
-    "age1w8xkpnudhum95ethf94jkqkslgmk544pn0mh87egcnqwp37ztc3qrj6kcs",
-  ]
+[providers.sync]
+type = "age"
+# private key
+key_file = "~/.config/fnox/age.txt"
+# public key
+recipients = [
+  "age1w8xkpnudhum95ethf94jkqkslgmk544pn0mh87egcnqwp37ztc3qrj6kcs",
+]
 
-  [providers."op:ktbs:credential"]
-  account = "ktbsoft.1password.com"
-  type    = "1password"
-  vault   = "credential"
-  
-  [providers."op:ktbs:infra"]
-  account = "ktbsoft.1password.com"
-  type    = "1password"
-  vault   = "infra"
+[providers."op:ktbs:credential"]
+account = "ktbsoft.1password.com"
+type = "1password"
+vault = "credential"
 
-  [providers."op:personal:credential"]
-  account = "my.1password.com"
-  type    = "1password"
-  vault   = "credential"
+[providers."op:ktbs:infra"]
+account = "ktbsoft.1password.com"
+type = "1password"
+vault = "infra"
+
+[providers."op:personal:credential"]
+account = "my.1password.com"
+type = "1password"
+vault = "credential"
 
 [secrets]
-  [secrets.GITHUB_USERNAME]
-  default     = "bkenks"
-  description = "Github Username"
+[secrets.GITHUB_USERNAME]
+default = "bkenks"
+description = "Github Username"
 
-  [secrets.GITHUB_TOKEN]
-  description = "Github PAT"
-  provider    = "op:personal:credential"
-  value       = "github.pat/token"
+[secrets.GITHUB_TOKEN]
+description = "Github PAT"
+provider = "op:personal:credential"
+value = "github.pat/token"
 sync = { provider = "sync", value = "fnox-age-batch-v1:YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSBZblU0Z3VVeUZQa3hsNXBCR0pGR3U3cm96a3c3dmFUM0IrTkFycmcyNldFCnFWcnlwMDhseEVLdGlBbDBTSFBYbXl0SEZaOWoxNmFLWmJ3UWtxV0k3MXMKLT4gJWErfi0tZ3JlYXNlIFMwPGMwagpGN3Zha3JQeXMycnFmZytZcEZqaG95NjlzaWJ2NUk4MGJUSlBTaW1kNTFGK1RVRUNkeXJqTlE1K0hObG8vL1ROCnJWemxOTElkcEdwTlhoc1hwbFBvV3BrSm91Q01JQmF5Z1JPbG96UDNiY3FaNmpqL3ZXYjJxby9xNmcKLS0tIDNLNGlDZ08wU1VjY1ZZSzM4WThRLzMvdTBEWGtBYXJpekVRVU5ycEJIcVkK3uzlAUrn4k4CE3clTDdJyOU7x6Y9e1tteHQNymU5Tp+5dVEx5XIJHgSFDz8CpKWFv3Qhgo/vgtUg7mft9JhqqXim5Bvt2juGE+ToWw==:rZ8Bqt6GbzixlFmrUckxmPyf2m0bV1u3qyT8LeI48of0Z6+O797rWQNI49HlFKJQFE602wdvBdvJWUaZX5PHvIHvH7w=" }
 
-  [secrets.PANGOLIN_API_KEY]
-  description = "Personal Pangolin API Key"
-  provider    = "op:personal:credential"
-  value       = "pangolin.personal/credential"
+[secrets.PANGOLIN_API_KEY]
+description = "Personal Pangolin API Key"
+provider = "op:personal:credential"
+value = "pangolin.personal/credential"
 sync = { provider = "sync", value = "fnox-age-batch-v1:YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSBZblU0Z3VVeUZQa3hsNXBCR0pGR3U3cm96a3c3dmFUM0IrTkFycmcyNldFCnFWcnlwMDhseEVLdGlBbDBTSFBYbXl0SEZaOWoxNmFLWmJ3UWtxV0k3MXMKLT4gJWErfi0tZ3JlYXNlIFMwPGMwagpGN3Zha3JQeXMycnFmZytZcEZqaG95NjlzaWJ2NUk4MGJUSlBTaW1kNTFGK1RVRUNkeXJqTlE1K0hObG8vL1ROCnJWemxOTElkcEdwTlhoc1hwbFBvV3BrSm91Q01JQmF5Z1JPbG96UDNiY3FaNmpqL3ZXYjJxby9xNmcKLS0tIDNLNGlDZ08wU1VjY1ZZSzM4WThRLzMvdTBEWGtBYXJpekVRVU5ycEJIcVkK3uzlAUrn4k4CE3clTDdJyOU7x6Y9e1tteHQNymU5Tp+5dVEx5XIJHgSFDz8CpKWFv3Qhgo/vgtUg7mft9JhqqXim5Bvt2juGE+ToWw==:wB2rO2wWoA5f74o7NfJ5Aawz8atBd1wu8eGhkMv3an3rzDJ2yPmIrs57w9LRyowN2GZsU9R7CvP/xc/5fYu6a4kQJi+DI742nSRwno2TzmYecCkO" }
 
-  [secrets.KOMODO_API_KEY]
-  description = "Komodo API key (komodo MCP)"
-  provider    = "op:ktbs:infra"
-  value       = "komodo.mcp/KOMODO_API_KEY"
+[secrets.KOMODO_API_KEY]
+description = "Komodo API key (komodo MCP)"
+provider = "op:ktbs:infra"
+value = "komodo.mcp/KOMODO_API_KEY"
 sync = { provider = "sync", value = "fnox-age-batch-v1:YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSBZblU0Z3VVeUZQa3hsNXBCR0pGR3U3cm96a3c3dmFUM0IrTkFycmcyNldFCnFWcnlwMDhseEVLdGlBbDBTSFBYbXl0SEZaOWoxNmFLWmJ3UWtxV0k3MXMKLT4gJWErfi0tZ3JlYXNlIFMwPGMwagpGN3Zha3JQeXMycnFmZytZcEZqaG95NjlzaWJ2NUk4MGJUSlBTaW1kNTFGK1RVRUNkeXJqTlE1K0hObG8vL1ROCnJWemxOTElkcEdwTlhoc1hwbFBvV3BrSm91Q01JQmF5Z1JPbG96UDNiY3FaNmpqL3ZXYjJxby9xNmcKLS0tIDNLNGlDZ08wU1VjY1ZZSzM4WThRLzMvdTBEWGtBYXJpekVRVU5ycEJIcVkK3uzlAUrn4k4CE3clTDdJyOU7x6Y9e1tteHQNymU5Tp+5dVEx5XIJHgSFDz8CpKWFv3Qhgo/vgtUg7mft9JhqqXim5Bvt2juGE+ToWw==:RdKNafYBYbDwrHee0lDWGVn8KfAu/jIPzu6Qi4JjTtLkkLB+zS59m9/B3LpFvhAVRQjpQwCdRI86fw4/xz+qXFrML68Ik8qL" }
 
-  [secrets.KOMODO_API_SECRET]
-  description = "Komodo API secret (komodo MCP)"
-  provider    = "op:ktbs:infra"
-  value       = "komodo.mcp/KOMODO_API_SECRET"
+[secrets.KOMODO_API_SECRET]
+description = "Komodo API secret (komodo MCP)"
+provider = "op:ktbs:infra"
+value = "komodo.mcp/KOMODO_API_SECRET"
 sync = { provider = "sync", value = "fnox-age-batch-v1:YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSBZblU0Z3VVeUZQa3hsNXBCR0pGR3U3cm96a3c3dmFUM0IrTkFycmcyNldFCnFWcnlwMDhseEVLdGlBbDBTSFBYbXl0SEZaOWoxNmFLWmJ3UWtxV0k3MXMKLT4gJWErfi0tZ3JlYXNlIFMwPGMwagpGN3Zha3JQeXMycnFmZytZcEZqaG95NjlzaWJ2NUk4MGJUSlBTaW1kNTFGK1RVRUNkeXJqTlE1K0hObG8vL1ROCnJWemxOTElkcEdwTlhoc1hwbFBvV3BrSm91Q01JQmF5Z1JPbG96UDNiY3FaNmpqL3ZXYjJxby9xNmcKLS0tIDNLNGlDZ08wU1VjY1ZZSzM4WThRLzMvdTBEWGtBYXJpekVRVU5ycEJIcVkK3uzlAUrn4k4CE3clTDdJyOU7x6Y9e1tteHQNymU5Tp+5dVEx5XIJHgSFDz8CpKWFv3Qhgo/vgtUg7mft9JhqqXim5Bvt2juGE+ToWw==:Pi7RccJ4Rrju2xxY638XtBUjqMho45GrQ4RAxuCh3787gVG8Maldzv2WhZM/HFIKqO+f3p+mrTKOrK9UytlX5Sqz+N7P3yM7" }
 
-  [secrets.KOMODO_CLI_KEY]
-  description = "Komodo CLI key"
-  provider    = "op:ktbs:infra"
-  value       = "komodo.mcp/KOMODO_API_KEY"
+[secrets.KOMODO_CLI_KEY]
+description = "Komodo CLI key"
+provider = "op:ktbs:infra"
+value = "komodo.mcp/KOMODO_API_KEY"
 sync = { provider = "sync", value = "fnox-age-batch-v1:YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSBZblU0Z3VVeUZQa3hsNXBCR0pGR3U3cm96a3c3dmFUM0IrTkFycmcyNldFCnFWcnlwMDhseEVLdGlBbDBTSFBYbXl0SEZaOWoxNmFLWmJ3UWtxV0k3MXMKLT4gJWErfi0tZ3JlYXNlIFMwPGMwagpGN3Zha3JQeXMycnFmZytZcEZqaG95NjlzaWJ2NUk4MGJUSlBTaW1kNTFGK1RVRUNkeXJqTlE1K0hObG8vL1ROCnJWemxOTElkcEdwTlhoc1hwbFBvV3BrSm91Q01JQmF5Z1JPbG96UDNiY3FaNmpqL3ZXYjJxby9xNmcKLS0tIDNLNGlDZ08wU1VjY1ZZSzM4WThRLzMvdTBEWGtBYXJpekVRVU5ycEJIcVkK3uzlAUrn4k4CE3clTDdJyOU7x6Y9e1tteHQNymU5Tp+5dVEx5XIJHgSFDz8CpKWFv3Qhgo/vgtUg7mft9JhqqXim5Bvt2juGE+ToWw==:JEACxXM1ZN2ycFn+A+oLNbCO/F7cmcTzfLwJK6+NYNnRUag8YzQw+t/Rd4bDfoIlcl/OhpobHvnAQoh8y1e9XxtQE+Oz3MSf" }
 
-  [secrets.KOMODO_CLI_SECRET]
-  description = "Komodo CLI secret"
-  provider    = "op:ktbs:infra"
-  value       = "komodo.mcp/KOMODO_API_SECRET"
+[secrets.KOMODO_CLI_SECRET]
+description = "Komodo CLI secret"
+provider = "op:ktbs:infra"
+value = "komodo.mcp/KOMODO_API_SECRET"
 sync = { provider = "sync", value = "fnox-age-batch-v1:YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSBZblU0Z3VVeUZQa3hsNXBCR0pGR3U3cm96a3c3dmFUM0IrTkFycmcyNldFCnFWcnlwMDhseEVLdGlBbDBTSFBYbXl0SEZaOWoxNmFLWmJ3UWtxV0k3MXMKLT4gJWErfi0tZ3JlYXNlIFMwPGMwagpGN3Zha3JQeXMycnFmZytZcEZqaG95NjlzaWJ2NUk4MGJUSlBTaW1kNTFGK1RVRUNkeXJqTlE1K0hObG8vL1ROCnJWemxOTElkcEdwTlhoc1hwbFBvV3BrSm91Q01JQmF5Z1JPbG96UDNiY3FaNmpqL3ZXYjJxby9xNmcKLS0tIDNLNGlDZ08wU1VjY1ZZSzM4WThRLzMvdTBEWGtBYXJpekVRVU5ycEJIcVkK3uzlAUrn4k4CE3clTDdJyOU7x6Y9e1tteHQNymU5Tp+5dVEx5XIJHgSFDz8CpKWFv3Qhgo/vgtUg7mft9JhqqXim5Bvt2juGE+ToWw==:zYGpZudjNiDi4FCJ1Fhugbp8oCPgveVvRp7ZXSnWFwyT5lkFfBgZWFvwlargupO3peoM59bBaCSPrQl2QawPhlbtWxeTgsNt" }
 
+[secrets.B2_APPLICATION_KEY_ID]
+description = "Backblaze ID"
+provider = "op:personal:credential"
+value = "backblaze.b2.master-app-key/key_id"
 
-  [secrets.B2_APPLICATION_KEY_ID]
-  description = "Backblaze ID"
-  provider    = "op:personal:credential"
-  value       = "backblaze.b2.master-app-key/key_id"
-
-  [secrets.B2_APPLICATION_KEY]
-  description = "Backblaze PAT"
-  provider    = "op:personal:credential"
-  value       = "backblaze.b2.master-app-key/secret_key"
+[secrets.B2_APPLICATION_KEY]
+description = "Backblaze PAT"
+provider = "op:personal:credential"
+value = "backblaze.b2.master-app-key/secret_key"
