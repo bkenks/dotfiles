@@ -74,13 +74,13 @@ sync = { provider = "sync", value = "fnox-age-batch-v1:YWdlLWVuY3J5cHRpb24ub3JnL
   value       = "komodo.mcp/KOMODO_API_SECRET"
 sync = { provider = "sync", value = "fnox-age-batch-v1:YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSBZQ0FHZWZTZWh6VXZkU3RqVitBbHo5MXdqYjlTUnRwZWJ2cDVuUVlKV3hVCkhaUUlzRnhjekNFNGZHUWU3TVNDSjdRZUlEYWJUeUh1cU91NnkvK0NraGcKLT4gYCJoW0RaQnctZ3JlYXNlIGx1SnlrQyA8V1RZSTJfICIKdFowQk0wMVNhK2M5WVNmQ29UbVNibHpSNkdVZXVDV3p2QjE2NEVQblBZMzdFRllLd0Z6cFZYb01URklrTEh4SgpTM3RSMmt5WUZYMXlCMVAyRmk1dXBGNXpRQQotLS0gd0l0TkdkZzVRZ2QxQzB6ZGNHWHNBMGcxZUduNXlwOWNCL2p6ajFUUGp5SQrwjfnPcM6Y75daNyIDHMuxSY7HFbje3mqWGDN3TpjONIvdMaoNQWhH34d6xWSlR5SoO2dc4Dd5iVsTeKSzSCABj6u70FWr0vS7VNfo:OrXnRe4n2lMlfCleiaCgghHidWKFEMrwQoIfuapIVyryeSLjbfw+lMMfyb4SfHWc/LmExF7ZiK36Vzyc+kiGxNUt8OAk4twa" }
 
-[profiles.backblaze]
-  [profiles.backblaze.secrets.B2_APPLICATION_KEY_ID]
+
+  [secrets.B2_APPLICATION_KEY_ID]
   description = "Backblaze ID"
   provider    = "op:personal:credential"
   value       = "backblaze-b2.master-app-key/key_id"
 
-  [profiles.backblaze.secrets.B2_APPLICATION_KEY]
+  [secrets.B2_APPLICATION_KEY]
   description = "Backblaze PAT"
   provider    = "op:personal:credential"
   value       = "backblaze-b2.master-app-key/credential"
