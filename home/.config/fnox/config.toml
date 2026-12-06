@@ -79,7 +79,6 @@ sync = { provider = "sync", value = "fnox-age-batch-v1:YWdlLWVuY3J5cHRpb24ub3JnL
   description = "Backblaze ID"
   provider    = "op:personal:credential"
   value       = "backblaze.b2.master-app-key/key_id"
-sync = { provider = "sync", value = "fnox-age-batch-v1:YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSBZblU0Z3VVeUZQa3hsNXBCR0pGR3U3cm96a3c3dmFUM0IrTkFycmcyNldFCnFWcnlwMDhseEVLdGlBbDBTSFBYbXl0SEZaOWoxNmFLWmJ3UWtxV0k3MXMKLT4gJWErfi0tZ3JlYXNlIFMwPGMwagpGN3Zha3JQeXMycnFmZytZcEZqaG95NjlzaWJ2NUk4MGJUSlBTaW1kNTFGK1RVRUNkeXJqTlE1K0hObG8vL1ROCnJWemxOTElkcEdwTlhoc1hwbFBvV3BrSm91Q01JQmF5Z1JPbG96UDNiY3FaNmpqL3ZXYjJxby9xNmcKLS0tIDNLNGlDZ08wU1VjY1ZZSzM4WThRLzMvdTBEWGtBYXJpekVRVU5ycEJIcVkK3uzlAUrn4k4CE3clTDdJyOU7x6Y9e1tteHQNymU5Tp+5dVEx5XIJHgSFDz8CpKWFv3Qhgo/vgtUg7mft9JhqqXim5Bvt2juGE+ToWw==:xlQLOSjN53xUaQpc8/HsER8y+y8fJmO91Zr0XLo7Pbmn89/BwOa1zA==" }
 
   [secrets.B2_APPLICATION_KEY]
   description = "Backblaze PAT"
