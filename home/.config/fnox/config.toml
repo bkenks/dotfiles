@@ -78,9 +78,9 @@ sync = { provider = "sync", value = "fnox-age-batch-v1:YWdlLWVuY3J5cHRpb24ub3JnL
   [secrets.B2_APPLICATION_KEY_ID]
   description = "Backblaze ID"
   provider    = "op:personal:credential"
-  value       = "backblaze-b2.master-app-key/key_id"
+  value       = "backblaze.b2.master-app-key/key_id"
 
   [secrets.B2_APPLICATION_KEY]
   description = "Backblaze PAT"
   provider    = "op:personal:credential"
-  value       = "backblaze-b2.master-app-key/credential"
+  value       = "backblaze.b2.master-app-key/credential"
