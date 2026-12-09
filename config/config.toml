@@ -200,6 +200,10 @@ clgen = 'export CLAUDE_CONFIG_DIR=~/.config/kclaude/general && echo "Claude Prof
 cldef = 'unset CLAUDE_CONFIG_DIR && echo "Claude Profile: Default\n"'
 
 m     = "mise"
+mu    = "mise use"
+mr    = "mise run"
+mp    = "mise prune"
+mo    = "mise outdated"
 md    = "mise dotfiles"
 mda   = "mise dotfiles apply"
 mdar  = 'mise dotfiles apply && exec "$SHELL" -l'
