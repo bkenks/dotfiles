@@ -59,6 +59,7 @@ rust                          = "latest"
 gum                           = "latest"
 tombi = "latest"
 "go:charm.land/glow/v3" = "latest"
+dasel = "latest"
 
 # ==============================================================================
 # Bootstrap: machine setup (shell, packages, macOS defaults, services)
