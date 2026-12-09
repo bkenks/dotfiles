@@ -1,0 +1,1 @@
+source <(dasel completion zsh)
