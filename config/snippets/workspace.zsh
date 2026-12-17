@@ -5,5 +5,5 @@ ws() {
   for p in "$@"; do
     ln -sfn ${p:a} $dir/${p:t}
   done
-  ${WS_EDITOR:-fresh} $dir
+  ${=WS_EDITOR:-${VISUAL:-${EDITOR:-fresh}}} $dir
 }
