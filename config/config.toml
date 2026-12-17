@@ -16,47 +16,47 @@ _.path = ["/Applications/Inkscape.app/Contents/MacOS"]
 
 # Short names for tools pulled from non-default backends
 [tool_alias]
-ccstatusline = "npm:ccstatusline"
-ccusage = "npm:ccusage"
-gitkeeper = "forgejo:bkenks/gitkeeper"
-lighthouse = "npm:lighthouse"
-likec4 = "npm:likec4"
-treefmt = "aqua:numtide/treefmt"
+ccstatusline   = "npm:ccstatusline"
+ccusage        = "npm:ccusage"
+gitkeeper      = "forgejo:bkenks/gitkeeper"
+lighthouse     = "npm:lighthouse"
+likec4         = "npm:likec4"
+treefmt        = "aqua:numtide/treefmt"
 woodpecker-cli = "github:woodpecker-ci/woodpecker"
 
 [tools]
-1password = "2.43"
-copier = "9.19"
-cue = "0.18.0"
-fd = "10.5"
-fnox = "1.51"
-go = "1.27"
-gofumpt = "0.12"
-java = "temurin-25"
-likec4 = "1.61"
-lychee = "0.24"
-node = "26.14"
-rg = "16.0"
-shellcheck = "0.11"
-shfmt = "3.15"
-starship = "1.27"
-taplo = "0.10"
-"aqua:numtide/treefmt" = "2.6"
-watchexec = "2.8"
-worktrunk = "0.83"
-"npm:repomix" = "latest"
-"github:bkenks/gitkeeper" = { version = "latest", bin = "gitkeeper", minimum_release_age = "0h" }
+1password                     = "2.43"
+copier                        = "9.19"
+cue                           = "0.18.0"
+fd                            = "10.5"
+fnox                          = "1.51"
+go                            = "1.27"
+gofumpt                       = "0.12"
+java                          = "temurin-25"
+likec4                        = "1.61"
+lychee                        = "0.24"
+node                          = "26.14"
+rg                            = "16.0"
+shellcheck                    = "0.11"
+shfmt                         = "3.15"
+starship                      = "1.27"
+taplo                         = "0.10"
+"aqua:numtide/treefmt"        = "2.6"
+watchexec                     = "2.8"
+worktrunk                     = "0.83"
+"npm:repomix"                 = "latest"
+"github:bkenks/gitkeeper"     = { version = "latest", bin = "gitkeeper", minimum_release_age = "0h" }
 "go:github.com/bkenks/macfig" = { version = "latest", minimum_release_age = "0h" }
 "go:github.com/bkenks/cellar" = { version = "latest", minimum_release_age = "0h" }
-"go:github.com/bkenks/goot" = { version = "latest", minimum_release_age = "0h" }
-"go:github.com/bkenks/sonk" = { version = "latest", minimum_release_age = "0h" }
-"github:bkenks/gitdeck" = { version = "latest", bin = "gitdeck", minimum_release_age = "0h" }
-uv = "0.13.0"
-python = "3.15"
-"pypi:trafilatura" = { version = "2.4.0", with = ["pysocks"] }
-"aqua:charmbracelet/freeze" = "latest"
-rust = "latest"
-gum = "latest"
+"go:github.com/bkenks/goot"   = { version = "latest", minimum_release_age = "0h" }
+"go:github.com/bkenks/sonk"   = { version = "latest", minimum_release_age = "0h" }
+"github:bkenks/gitdeck"       = { version = "latest", bin = "gitdeck", minimum_release_age = "0h" }
+uv                            = "0.13.0"
+python                        = "3.15"
+"pypi:trafilatura"            = { version = "2.4.0", with = ["pysocks"] }
+"aqua:charmbracelet/freeze"   = "latest"
+rust                          = "latest"
+gum                           = "latest"
 tombi = "latest"
 "go:charm.land/glow/v3" = "latest"
 dasel = "latest"
@@ -69,60 +69,60 @@ dasel = "latest"
 
 [bootstrap.packages]
 # Casks
-"brew-cask:1password" = "latest"
-"brew-cask:font-maple-mono" = "latest"
-"brew-cask:font-maple-mono-nf" = "latest"
+"brew-cask:1password"             = "latest"
+"brew-cask:font-maple-mono"       = "latest"
+"brew-cask:font-maple-mono-nf"    = "latest"
 "brew-cask:font-maple-mono-nf-cn" = "latest"
-"brew-cask:iterm2" = "latest"
-"brew-cask:keyclu" = "latest"
-"brew-cask:lm-studio" = "latest"
-"brew-cask:macshot" = "latest"
-"brew-cask:openlogi" = "latest"
-"brew-cask:vscodium" = "latest"
-"brew-cask:zen" = "latest"
+"brew-cask:iterm2"                = "latest"
+"brew-cask:keyclu"                = "latest"
+"brew-cask:lm-studio"             = "latest"
+"brew-cask:macshot"               = "latest"
+"brew-cask:openlogi"              = "latest"
+"brew-cask:vscodium"              = "latest"
+"brew-cask:zen"                   = "latest"
 # Formulae
-"brew:b2-tools" = "latest"
-"brew:bbrew" = "latest"
-"brew:colima" = "latest"
-"brew:docker" = "latest"
-"brew:docker-buildx" = "latest"
+"brew:b2-tools"       = "latest"
+"brew:bbrew"          = "latest"
+"brew:colima"         = "latest"
+"brew:docker"         = "latest"
+"brew:docker-buildx"  = "latest"
 "brew:docker-compose" = "latest"
-"brew:gh" = "latest"
-"brew:git" = "latest"
-"brew:helix" = "latest"
-"brew:imagemagick" = "latest"
-"brew:lazydocker" = "latest"
-"brew:lazygit" = "latest"
-"brew:mas" = "latest"
-"brew:mole" = "latest"
-"brew:ov" = "latest"
+"brew:gh"             = "latest"
+"brew:git"            = "latest"
+"brew:helix"          = "latest"
+"brew:imagemagick"    = "latest"
+"brew:lazydocker"     = "latest"
+"brew:lazygit"        = "latest"
+"brew:mas"            = "latest"
+"brew:mole"           = "latest"
+"brew:ov"             = "latest"
 "brew:technitium-dns" = "latest"
-"brew:tree" = "latest"
-"brew:dasel" = "latest"
+"brew:tree"           = "latest"
+"brew:dasel"          = "latest"
 # Mac App Store
-"mas:1236045954" = "latest"  # Canary Mail
-"mas:6468120888" = "latest"  # CleanMyKeyboard
+"mas:1236045954"  = "latest" # Canary Mail
+"mas:6468120888"  = "latest" # CleanMyKeyboard
 "brew:flashspace" = "latest"
 
 # --- macOS defaults ------------------------------------------------------------
 
 [bootstrap.macos.dock]
-autohide = true
-autohide_delay = 0
+autohide               = true
+autohide_delay         = 0
 autohide_time_modifier = 0.25
-show_recents = false
+show_recents           = false
 
 [bootstrap.macos.finder]
-preferred_view_style = "list"
+preferred_view_style    = "list"
 show_extensions_warning = false
-show_pathbar = true
-sort_folders_first = true
+show_pathbar            = true
+sort_folders_first      = true
 
 [bootstrap.macos.keyboard]
-automatic_capitalization = false
+automatic_capitalization      = false
 automatic_spelling_correction = false
-initial_key_repeat = 15
-key_repeat = 2
+initial_key_repeat            = 15
+key_repeat                    = 2
 
 [bootstrap.macos.defaults.NSGlobalDomain]
 NSFileViewer = "com.binarynights.ForkLift"
@@ -157,27 +157,27 @@ exclude = [
 
 [dotfiles]
 # --- Tracked files/directories -------------------------------------------------
-"~/.config/ccstatusline" = { mode = "track" }
-"~/.config/fnox" = { mode = "track", exclude = ["age.txt"] }
-"~/.config/git" = { mode = "track" }
-"~/.config/karabiner/karabiner.json" = { mode = "track" }
-"~/.config/mise" = { mode = "track" }
-"~/.config/starship.toml" = { mode = "track" }
+"~/.config/ccstatusline"                              = { mode = "track" }
+"~/.config/fnox"                                      = { mode = "track", exclude = ["age.txt"] }
+"~/.config/git"                                       = { mode = "track" }
+"~/.config/karabiner/karabiner.json"                  = { mode = "track" }
+"~/.config/mise"                                      = { mode = "track" }
+"~/.config/starship.toml"                             = { mode = "track" }
 "~/Library/Application Support/VSCodium/product.json" = { mode = "track" }
 
 # --- ~/.zshrc: inline blocks ---------------------------------------------------
-"~/.zshrc/brew.settings" = { block = "export HOMEBREW_NO_ENV_HINTS=1" }
-"~/.zshrc/fnox" = { block = 'eval "$(fnox activate zsh)"' }
-"~/.zshrc/starship" = { block = 'eval "$(starship init zsh)"' }
+"~/.zshrc/brew.settings" = { block = 'export HOMEBREW_NO_ENV_HINTS=1' }
+"~/.zshrc/fnox"          = { block = 'eval "$(fnox activate zsh)"' }
+"~/.zshrc/starship"      = { block = 'eval "$(starship init zsh)"' }
 
 # --- ~/.zshrc: blocks from dotfiles-snippets/ ----------------------------------
 "~/.zshrc/functions" = { template = "tera", block = '{{ read_file(path=vars.pathdir_snippets ~ "/functions.zsh") }}' }
-"~/.zshrc/editors" = { template = "tera", block = '{{ read_file(path=vars.pathdir_snippets ~ "/editors.zsh") }}' }
-"~/.zshrc/completions" = { template = "tera", block = '{{ read_file(path=vars.pathdir_snippets ~ "/completions.zsh") }}' }
+"~/.zshrc/editors"   = { template = "tera", block = '{{ read_file(path=vars.pathdir_snippets ~ "/editors.zsh") }}' }
+"~/.zshrc/completions"   = { template = "tera", block = '{{ read_file(path=vars.pathdir_snippets ~ "/completions.zsh") }}' }
 
 [dotfiles."~/.zshrc/ws"]
 template = "tera"
-block = ""
+block    = ""
 
 # ==============================================================================
 # Shell aliases (set by `mise activate`)
@@ -185,41 +185,41 @@ block = ""
 
 [shell_alias]
 # --- Quick Actions -------------------------------------------------------------
-fresh = "nopad fresh"  # nopad() lives in snippets/functions.zsh
-r = 'exec "$SHELL" -l'
-c = "clear"
-h = "gum filter < $HISTFILE --height 20"
+fresh = "nopad fresh"                                    # nopad() lives in snippets/functions.zsh
+r     = 'exec "$SHELL" -l'
+c     = "clear"
+h     = "gum filter < $HISTFILE --height 20"
 econf = "fresh ~/.config"
-essh = "fresh ~/.ssh"
+essh  = "fresh ~/.ssh"
 hosts = 'SUDO_EDITOR="codium --wait" sudo -e /etc/hosts'
-sshclean = "ssh -F /dev/null"
+sshclean = 'ssh -F /dev/null'
 
 # --- CLI Tools -----------------------------------------------------------------
-lssh = "lazyssh"
-lg = "lazygit"
-gk = "gitkeeper"
-peck = "woodpecker-cli"
+lssh    = "lazyssh"
+lg      = "lazygit"
+gk      = "gitkeeper"
+peck    = "woodpecker-cli"
 ghostty = "/Applications/Ghostty.app/Contents/MacOS/ghostty"
 
 clgen = 'export CLAUDE_CONFIG_DIR=~/.config/kclaude/general && echo "Claude Profile: General\n"'
 cldef = 'unset CLAUDE_CONFIG_DIR && echo "Claude Profile: Default\n"'
 
-m = "mise"
-mu = "mise use"
-mr = "mise run"
-mp = "mise prune"
-mo = "mise outdated"
-md = "mise dotfiles"
-mda = "mise dotfiles apply"
-mdar = 'mise dotfiles apply && exec "$SHELL" -l'
-mb = "mise bootstrap"
-mbp = "mise bootstrap packages"
+m     = "mise"
+mu    = "mise use"
+mr    = "mise run"
+mp    = "mise prune"
+mo    = "mise outdated"
+md    = "mise dotfiles"
+mda   = "mise dotfiles apply"
+mdar  = 'mise dotfiles apply && exec "$SHELL" -l'
+mb    = "mise bootstrap"
+mbp   = "mise bootstrap packages"
 mbpug = "mise bootstrap packages use -g"
-mbpp = "mise bootstrap packages prune"
+mbpp  = "mise bootstrap packages prune"
 ll = "ls -la"
 msa = "mise shell-alias"
 co = "codium"
 
 [tasks."fnox:sync:global"]
 description = "Sync global secrets locally via Fnox"
-run = "fnox sync --provider sync -g -f"
+run         = "fnox sync --provider sync -g -f"
