@@ -174,7 +174,7 @@ exclude = [
 "~/.zshrc/functions"   = { template = "tera", block = '{{ read_file(path=vars.pathdir_snippets ~ "/functions.zsh") }}' }
 "~/.zshrc/editors"     = { template = "tera", block = '{{ read_file(path=vars.pathdir_snippets ~ "/editors.zsh") }}' }
 "~/.zshrc/completions" = { template = "tera", block = '{{ read_file(path=vars.pathdir_snippets ~ "/completions.zsh") }}' }
-"~/.zshrc/workspace"          = { template = "tera", block = '{{ read_file(path=vars.pathdir_snippets ~ "/workspace.sh") }}' }
+"~/.zshrc/workspace"   = { template = "tera", block = '{{ read_file(path=vars.pathdir_snippets ~ "/workspace.sh") }}' }
 
 # ==============================================================================
 # Shell aliases (set by `mise activate`)
