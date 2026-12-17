@@ -175,6 +175,10 @@ exclude = [
 "~/.zshrc/editors"   = { template = "tera", block = '{{ read_file(path=vars.pathdir_snippets ~ "/editors.zsh") }}' }
 "~/.zshrc/completions"   = { template = "tera", block = '{{ read_file(path=vars.pathdir_snippets ~ "/completions.zsh") }}' }
 
+[dotfiles."~/.zshrc/ws"]
+template = "tera"
+block    = ""
+
 # ==============================================================================
 # Shell aliases (set by `mise activate`)
 # ==============================================================================
