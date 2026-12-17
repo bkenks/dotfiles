@@ -6,8 +6,8 @@ ws() {
   fi
 
   if [[ -z $1 ]]; then
-  echo "usage: ws <name> [path...]" >&2
-  return 1
+    echo "usage: ws <name> [path...]" >&2
+    return 1
   fi
 
   local name=$1; shift
