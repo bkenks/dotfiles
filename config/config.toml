@@ -188,6 +188,7 @@ h     = "gum filter < $HISTFILE --height 20"
 econf = "fresh ~/.config"
 essh  = "fresh ~/.ssh"
 hosts = 'SUDO_EDITOR="codium --wait" sudo -e /etc/hosts'
+sshclean = 'ssh -F /dev/null'
 
 # --- CLI Tools -----------------------------------------------------------------
 lssh    = "lazyssh"
