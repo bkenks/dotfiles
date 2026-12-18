@@ -188,8 +188,8 @@ exclude = [
 [shell_alias]
 # --- Quick Actions -------------------------------------------------------------
 fresh    = "nopad fresh"                                     # nopad() lives in snippets/functions.zsh
-r        = 'exec "$SHELL" -l'
-c        = "clear"
+# r        = 'exec "$SHELL" -l'
+# c        = "clear"
 h        = "gum filter < $HISTFILE --height 20"
 econf    = "fresh ~/.config"
 essh     = "fresh ~/.ssh"
