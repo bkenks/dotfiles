@@ -1,7 +1,5 @@
 #:schema https://fnox.jdx.dev/schema.json
 
-default_provider = "sync"
-
 [daemon]
 enabled      = true
 idle_timeout = "24h"  # the daemon exits when idle, which drops the cache
