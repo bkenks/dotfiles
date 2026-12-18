@@ -1,4 +1,6 @@
 #:schema https://mise.jdx.dev/schema/mise.json
+# 
+# 
 
 # ==============================================================================
 # Core: mise settings, variables, environment
