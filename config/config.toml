@@ -4,7 +4,6 @@ include = [
   "git::https://github.com/bkenks/get.git//mise/base.toml?ref=v0.1.0"
 ]
 
-
 # ==============================================================================
 # Core: mise settings, variables, environment
 # ==============================================================================
