@@ -1,7 +1,7 @@
 #:schema https://mise.jdx.dev/schema/mise.json
 
 include = [
-  "git::https://github.com/bkenks/get.git//mise/base.toml?ref"
+  "git::https://github.com/bkenks/get.git//mise/base.toml?ref="
 ]
 
 # ==============================================================================
