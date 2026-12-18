@@ -164,19 +164,20 @@ exclude = [
 "~/.config/karabiner/karabiner.json"                  = { mode = "track" }
 "~/.config/mise"                                      = { mode = "track" }
 "~/.config/starship.toml"                             = { mode = "track" }
-"~/Library/Application Support/VSCodium/product.json" = { mode = "track" }
 
 # --- ~/.zshrc: inline blocks ---------------------------------------------------
 "~/.zshrc/brew.settings" = { block = "export HOMEBREW_NO_ENV_HINTS=1" }
-"~/.zshrc/fnox"          = { block = 'eval "$(fnox activate zsh)"' }
-"~/.zshrc/starship"      = { block = 'eval "$(starship init zsh)"' }
+"~/.zshrc/completions" = { template = "tera", block = '{{ read_file(path=vars.pathdir_snippets ~ "/completions.zsh") }}' }
 "~/.zshrc/direnv"        = { block = 'eval "$(direnv hook zsh)"' }
+"~/.zshrc/editors"     = { template = "tera", block = '{{ read_file(path=vars.pathdir_snippets ~ "/editors.zsh") }}' }
+"~/.zshrc/fnox"          = { block = 'eval "$(fnox activate zsh)"' }
 
 # --- ~/.zshrc: blocks from dotfiles-snippets/ ----------------------------------
 "~/.zshrc/functions"   = { template = "tera", block = '{{ read_file(path=vars.pathdir_snippets ~ "/functions.zsh") }}' }
-"~/.zshrc/editors"     = { template = "tera", block = '{{ read_file(path=vars.pathdir_snippets ~ "/editors.zsh") }}' }
-"~/.zshrc/completions" = { template = "tera", block = '{{ read_file(path=vars.pathdir_snippets ~ "/completions.zsh") }}' }
+"~/.zshrc/starship"      = { block = 'eval "$(starship init zsh)"' }
 "~/.zshrc/workspace"   = { template = "tera", block = '{{ read_file(path=vars.pathdir_snippets ~ "/workspace.zsh") }}' }
+"~/Library/Application Support/VSCodium/product.json" = { mode = "track" }
+"~/help" = {}
 
 # ==============================================================================
 # Shell aliases (set by `mise activate`)
