@@ -9,4 +9,4 @@
 #          e.g. `conf.d/tools.development.toml` loads only with `development`.
 #   - Off: every non-hidden TOML file in `conf.d` loads, regardless of name.
 env_conf_d = true
-auto_env = true
+auto_env   = true
