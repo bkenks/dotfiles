@@ -9,7 +9,7 @@ secrets = ["GITHUB_TOKEN", "PANGOLIN_API_KEY"]
 tools = ["exec"]
 
 [providers]
-[providers.sync]
+[providers."sync:age"]
 type = "age"
 # private key
 key_file = "~/.config/fnox/age.txt"
