@@ -217,7 +217,6 @@ mbpp  = "mise bootstrap packages prune"
 ll    = "ls -la"
 msa   = "mise shell-alias"
 co    = "codium"
-fnox-sync = "fnox sync -p sync-age"
 
 [tasks."fnox:sync:global"]
 description = "Sync global secrets locally via Fnox"
