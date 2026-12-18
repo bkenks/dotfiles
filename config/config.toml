@@ -4,9 +4,6 @@
 # Core: mise settings, variables, environment
 # ==============================================================================
 
-[settings.status]
-show_env = true
-
 [vars]
 pathdir_snippets = "{{config_root}}/.config/mise/snippets"
 
