@@ -10,7 +10,6 @@ pathdir_snippets = "{{config_root}}/.config/mise/snippets"
 [env]
 _.path       = ["/Applications/Inkscape.app/Contents/MacOS"]
 WS_EDITOR    = "codium"
-FNOX_PROFILE = "personal"
 
 # ==============================================================================
 # Tools: CLI tools managed by mise
