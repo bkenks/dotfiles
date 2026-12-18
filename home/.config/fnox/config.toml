@@ -34,53 +34,53 @@ type    = "1password"
 vault   = "credential"
 
 [secrets]
-[secrets.GITHUB_USERNAME]
+[profiles.personal.secrets.GITHUB_USERNAME]
 default     = "bkenks"
 description = "Github Username"
 
-[secrets.GITHUB_TOKEN]
+[profiles.personal.secrets.GITHUB_TOKEN]
 description = "Github PAT"
 provider    = "op:personal:credential"
 value       = "github.pat/token"
 sync        = { provider = "sync", value = "fnox-age-batch-v1:YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSB3NC9hcnBxTkdDVEZlV1lxTEV0MWVTTmo0MitMVlZCUk81alM1MHgrWmtzCksrSDdmUEFsVUlQa21HU1lBODR5NnJkS3AxK0xsbEFnY0E1WHA3MlE4ZDgKLT4gListZ3JlYXNlIG1qKU8wdSB0UX0uZHY8TiBSez5nIDdaemVRJzEKN05rYUlkZDUrekZLcEY2SWdudVR0dWlYM3MyaXViRzFxdng2SzlTbTBEV2VoSldOMFhPOE5NeDNud3dZaWczeQoyQWVCS2R6V0o4U29LaU9zREVyb2ZDNXBLQXdIUS9JCi0tLSB5cWFPckp4Tm1jQTVVWVE1SWo5L1NXc2t0bXUwSmpMczRRSzBxYWZwakpjCtH25CRtetQw5LGOp3ZXTbX8fbNz1MVrQqdVMr85bHSDClX+6Zd2p3kTGPyQIwGkb5KJdm22LDRpO/CD2ThE+YtRvvpbUdO5w0shyMI=:Y4qWz+F8CoHHIVdr0bFFMiHS5ApDUMoVhbsRUwTG1ldZaRm3AcNNTFDuQSZ1ZNFoFfreudlXNbJ3Je0FdQPrSvfqgl8=" }
 
-[secrets.PANGOLIN_API_KEY]
+[profiles.personal.secrets.PANGOLIN_API_KEY]
 description = "Personal Pangolin API Key"
 provider    = "op:personal:credential"
 value       = "pangolin.personal/credential"
 sync        = { provider = "sync", value = "fnox-age-batch-v1:YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSB3NC9hcnBxTkdDVEZlV1lxTEV0MWVTTmo0MitMVlZCUk81alM1MHgrWmtzCksrSDdmUEFsVUlQa21HU1lBODR5NnJkS3AxK0xsbEFnY0E1WHA3MlE4ZDgKLT4gListZ3JlYXNlIG1qKU8wdSB0UX0uZHY8TiBSez5nIDdaemVRJzEKN05rYUlkZDUrekZLcEY2SWdudVR0dWlYM3MyaXViRzFxdng2SzlTbTBEV2VoSldOMFhPOE5NeDNud3dZaWczeQoyQWVCS2R6V0o4U29LaU9zREVyb2ZDNXBLQXdIUS9JCi0tLSB5cWFPckp4Tm1jQTVVWVE1SWo5L1NXc2t0bXUwSmpMczRRSzBxYWZwakpjCtH25CRtetQw5LGOp3ZXTbX8fbNz1MVrQqdVMr85bHSDClX+6Zd2p3kTGPyQIwGkb5KJdm22LDRpO/CD2ThE+YtRvvpbUdO5w0shyMI=:Vr8Y6HNe7oEmyMXlMkJ1S1nK9B4Lwa/XDYxsjx1CVI2cek29lRj1iV8QerwLlK//uKLaG2lAs/NgScHoY6W3Pip6KGGXxcsmCM7yfmfzfQDb2QF2" }
 
-[secrets.KOMODO_API_KEY]
+[profiles.personal.secrets.KOMODO_API_KEY]
 description = "Komodo API key (komodo MCP)"
 provider    = "op:ktbs:infra"
 value       = "komodo.mcp/KOMODO_API_KEY"
 sync        = { provider = "sync", value = "fnox-age-batch-v1:YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSB3NC9hcnBxTkdDVEZlV1lxTEV0MWVTTmo0MitMVlZCUk81alM1MHgrWmtzCksrSDdmUEFsVUlQa21HU1lBODR5NnJkS3AxK0xsbEFnY0E1WHA3MlE4ZDgKLT4gListZ3JlYXNlIG1qKU8wdSB0UX0uZHY8TiBSez5nIDdaemVRJzEKN05rYUlkZDUrekZLcEY2SWdudVR0dWlYM3MyaXViRzFxdng2SzlTbTBEV2VoSldOMFhPOE5NeDNud3dZaWczeQoyQWVCS2R6V0o4U29LaU9zREVyb2ZDNXBLQXdIUS9JCi0tLSB5cWFPckp4Tm1jQTVVWVE1SWo5L1NXc2t0bXUwSmpMczRRSzBxYWZwakpjCtH25CRtetQw5LGOp3ZXTbX8fbNz1MVrQqdVMr85bHSDClX+6Zd2p3kTGPyQIwGkb5KJdm22LDRpO/CD2ThE+YtRvvpbUdO5w0shyMI=:2kROiZ61J0eeJebPfCwN6k2OpToFlRF6L+DNeOhT3IuLz+qqP2NJEbZ6ZcemjAUGduE6lMduhRRp8VTaryrANr1RY4SJR1wf" }
 
-[secrets.KOMODO_API_SECRET]
+[profiles.personal.secrets.KOMODO_API_SECRET]
 description = "Komodo API secret (komodo MCP)"
 provider    = "op:ktbs:infra"
 value       = "komodo.mcp/KOMODO_API_SECRET"
 sync        = { provider = "sync", value = "fnox-age-batch-v1:YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSB3NC9hcnBxTkdDVEZlV1lxTEV0MWVTTmo0MitMVlZCUk81alM1MHgrWmtzCksrSDdmUEFsVUlQa21HU1lBODR5NnJkS3AxK0xsbEFnY0E1WHA3MlE4ZDgKLT4gListZ3JlYXNlIG1qKU8wdSB0UX0uZHY8TiBSez5nIDdaemVRJzEKN05rYUlkZDUrekZLcEY2SWdudVR0dWlYM3MyaXViRzFxdng2SzlTbTBEV2VoSldOMFhPOE5NeDNud3dZaWczeQoyQWVCS2R6V0o4U29LaU9zREVyb2ZDNXBLQXdIUS9JCi0tLSB5cWFPckp4Tm1jQTVVWVE1SWo5L1NXc2t0bXUwSmpMczRRSzBxYWZwakpjCtH25CRtetQw5LGOp3ZXTbX8fbNz1MVrQqdVMr85bHSDClX+6Zd2p3kTGPyQIwGkb5KJdm22LDRpO/CD2ThE+YtRvvpbUdO5w0shyMI=:gb+PUCGw3Y47wpX9VwuUlHeSDJ+b2Q3P5N97c1SV4e5tJgG7+xcuwgkYfzP0SzgKa9GLD299o8bY7PE0QRLfJpnzJqNRRz7V" }
 
-[secrets.KOMODO_CLI_KEY]
+[profiles.personal.secrets.KOMODO_CLI_KEY]
 description = "Komodo CLI key"
 provider    = "op:ktbs:infra"
 value       = "komodo.mcp/KOMODO_API_KEY"
 sync        = { provider = "sync", value = "fnox-age-batch-v1:YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSB3NC9hcnBxTkdDVEZlV1lxTEV0MWVTTmo0MitMVlZCUk81alM1MHgrWmtzCksrSDdmUEFsVUlQa21HU1lBODR5NnJkS3AxK0xsbEFnY0E1WHA3MlE4ZDgKLT4gListZ3JlYXNlIG1qKU8wdSB0UX0uZHY8TiBSez5nIDdaemVRJzEKN05rYUlkZDUrekZLcEY2SWdudVR0dWlYM3MyaXViRzFxdng2SzlTbTBEV2VoSldOMFhPOE5NeDNud3dZaWczeQoyQWVCS2R6V0o4U29LaU9zREVyb2ZDNXBLQXdIUS9JCi0tLSB5cWFPckp4Tm1jQTVVWVE1SWo5L1NXc2t0bXUwSmpMczRRSzBxYWZwakpjCtH25CRtetQw5LGOp3ZXTbX8fbNz1MVrQqdVMr85bHSDClX+6Zd2p3kTGPyQIwGkb5KJdm22LDRpO/CD2ThE+YtRvvpbUdO5w0shyMI=:QU1/ebkWGiRygGB0nBYIe7UdXJ0Yomwhq1ryToOM+NGUTxOgVlEHt3ch3btv1HvMu6wuFJDwBEp9f4z5aga0gOX9TOcVKFWk" }
 
-[secrets.KOMODO_CLI_SECRET]
+[profiles.personal.secrets.KOMODO_CLI_SECRET]
 description = "Komodo CLI secret"
 provider    = "op:ktbs:infra"
 value       = "komodo.mcp/KOMODO_API_SECRET"
 sync        = { provider = "sync", value = "fnox-age-batch-v1:YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSB3NC9hcnBxTkdDVEZlV1lxTEV0MWVTTmo0MitMVlZCUk81alM1MHgrWmtzCksrSDdmUEFsVUlQa21HU1lBODR5NnJkS3AxK0xsbEFnY0E1WHA3MlE4ZDgKLT4gListZ3JlYXNlIG1qKU8wdSB0UX0uZHY8TiBSez5nIDdaemVRJzEKN05rYUlkZDUrekZLcEY2SWdudVR0dWlYM3MyaXViRzFxdng2SzlTbTBEV2VoSldOMFhPOE5NeDNud3dZaWczeQoyQWVCS2R6V0o4U29LaU9zREVyb2ZDNXBLQXdIUS9JCi0tLSB5cWFPckp4Tm1jQTVVWVE1SWo5L1NXc2t0bXUwSmpMczRRSzBxYWZwakpjCtH25CRtetQw5LGOp3ZXTbX8fbNz1MVrQqdVMr85bHSDClX+6Zd2p3kTGPyQIwGkb5KJdm22LDRpO/CD2ThE+YtRvvpbUdO5w0shyMI=:AU/0f74Zy1McyLkHwHwkBPe/Y4GNpCFOs+Ro+SxVJ7rMfULaCFdl4mldy02kTeXPkldONsETWN6uDUVXR7HYkShnYGmC3d04" }
 
-[secrets.B2_APPLICATION_KEY_ID]
+[profiles.personal.secrets.B2_APPLICATION_KEY_ID]
 description = "Backblaze ID"
 provider    = "op:personal:credential"
 value       = "backblaze.b2.master-app-key/key_id"
 sync        = { provider = "sync", value = "fnox-age-batch-v1:YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSB3NC9hcnBxTkdDVEZlV1lxTEV0MWVTTmo0MitMVlZCUk81alM1MHgrWmtzCksrSDdmUEFsVUlQa21HU1lBODR5NnJkS3AxK0xsbEFnY0E1WHA3MlE4ZDgKLT4gListZ3JlYXNlIG1qKU8wdSB0UX0uZHY8TiBSez5nIDdaemVRJzEKN05rYUlkZDUrekZLcEY2SWdudVR0dWlYM3MyaXViRzFxdng2SzlTbTBEV2VoSldOMFhPOE5NeDNud3dZaWczeQoyQWVCS2R6V0o4U29LaU9zREVyb2ZDNXBLQXdIUS9JCi0tLSB5cWFPckp4Tm1jQTVVWVE1SWo5L1NXc2t0bXUwSmpMczRRSzBxYWZwakpjCtH25CRtetQw5LGOp3ZXTbX8fbNz1MVrQqdVMr85bHSDClX+6Zd2p3kTGPyQIwGkb5KJdm22LDRpO/CD2ThE+YtRvvpbUdO5w0shyMI=:xJK+Y/TkZTvqlsUNinj8pJpo5aqjmfctEypqeupYM4dBTgx4swopYw==" }
 
-[secrets.B2_APPLICATION_KEY]
+[profiles.personal.secrets.B2_APPLICATION_KEY]
 description = "Backblaze PAT"
 provider    = "op:personal:credential"
 value       = "backblaze.b2.master-app-key/secret_key"
