@@ -8,8 +8,8 @@
 pathdir_snippets = "{{config_root}}/.config/mise/snippets"
 
 [env]
-_.path       = ["/Applications/Inkscape.app/Contents/MacOS"]
-WS_EDITOR    = "codium"
+_.path    = ["/Applications/Inkscape.app/Contents/MacOS"]
+WS_EDITOR = "codium"
 
 # ==============================================================================
 # Tools: CLI tools managed by mise
@@ -158,26 +158,26 @@ exclude = [
 
 [dotfiles]
 # --- Tracked files/directories -------------------------------------------------
-"~/.config/ccstatusline"                              = { mode = "track" }
-"~/.config/fnox"                                      = { mode = "track", exclude = ["age.txt"] }
-"~/.config/git"                                       = { mode = "track" }
-"~/.config/karabiner/karabiner.json"                  = { mode = "track" }
-"~/.config/mise"                                      = { mode = "track" }
-"~/.config/starship.toml"                             = { mode = "track" }
+"~/.config/ccstatusline"             = { mode = "track" }
+"~/.config/fnox"                     = { mode = "track", exclude = ["age.txt"] }
+"~/.config/git"                      = { mode = "track" }
+"~/.config/karabiner/karabiner.json" = { mode = "track" }
+"~/.config/mise"                     = { mode = "track" }
+"~/.config/starship.toml"            = { mode = "track" }
 
 # --- ~/.zshrc: inline blocks ---------------------------------------------------
 "~/.zshrc/brew.settings" = { block = "export HOMEBREW_NO_ENV_HINTS=1" }
-"~/.zshrc/completions" = { template = "tera", block = '{{ read_file(path=vars.pathdir_snippets ~ "/completions.zsh") }}' }
+"~/.zshrc/completions"   = { template = "tera", block = '{{ read_file(path=vars.pathdir_snippets ~ "/completions.zsh") }}' }
 "~/.zshrc/direnv"        = { block = 'eval "$(direnv hook zsh)"' }
-"~/.zshrc/editors"     = { template = "tera", block = '{{ read_file(path=vars.pathdir_snippets ~ "/editors.zsh") }}' }
+"~/.zshrc/editors"       = { template = "tera", block = '{{ read_file(path=vars.pathdir_snippets ~ "/editors.zsh") }}' }
 "~/.zshrc/fnox"          = { block = 'eval "$(fnox activate zsh)"' }
 
 # --- ~/.zshrc: blocks from dotfiles-snippets/ ----------------------------------
-"~/.zshrc/functions"   = { template = "tera", block = '{{ read_file(path=vars.pathdir_snippets ~ "/functions.zsh") }}' }
-"~/.zshrc/starship"      = { block = 'eval "$(starship init zsh)"' }
-"~/.zshrc/workspace"   = { template = "tera", block = '{{ read_file(path=vars.pathdir_snippets ~ "/workspace.zsh") }}' }
+"~/.zshrc/functions"                                  = { template = "tera", block = '{{ read_file(path=vars.pathdir_snippets ~ "/functions.zsh") }}' }
+"~/.zshrc/starship"                                   = { block = 'eval "$(starship init zsh)"' }
+"~/.zshrc/workspace"                                  = { template = "tera", block = '{{ read_file(path=vars.pathdir_snippets ~ "/workspace.zsh") }}' }
 "~/Library/Application Support/VSCodium/product.json" = { mode = "track" }
-"~/help" = {}
+"~/help"                                              = {}
 
 # ==============================================================================
 # Shell aliases (set by `mise activate`)
