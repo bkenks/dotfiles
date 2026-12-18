@@ -1,1 +1,1 @@
-include = ["git::https://github.com/bkenks/get.git//mise/base.toml?ref=v0.2.0"]
+include = ["git::https://github.com/bkenks/get.git//mise/base.toml?ref=v0.1.1"]
