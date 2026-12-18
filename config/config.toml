@@ -168,10 +168,10 @@ exclude = [
 # --- ~/.zshrc: inline blocks ---------------------------------------------------
 "~/.zshrc/brew.settings" = { block = "export HOMEBREW_NO_ENV_HINTS=1" }
 "~/.zshrc/completions"   = { template = "tera", block = '{{ read_file(path=vars.pathdir_snippets ~ "/completions.zsh") }}' }
-"~/.zshrc/direnv"        = { block = 'eval "$(direnv∏ hook zsh)"' }
+"~/.zshrc/direnv"        = { block = 'eval "$(direnv hook zsh)"' }
 "~/.zshrc/editors"       = { template = "tera", block = '{{ read_file(path=vars.pathdir_snippets ~ "/editors.zsh") }}' }
 "~/.zshrc/fnox"          = { block = 'eval "$(fnox activate zsh)"' }
-"~/.zshrc/duckdb"          = { block = 'export PATH="/Users/briankenkel/.duckdb/cli/latest":$PATH' }
+"~/.zshrc/duckdb"        = { block = 'export PATH="/Users/briankenkel/.duckdb/cli/latest":$PATH' }
 
 # --- ~/.zshrc: blocks from dotfiles-snippets/ ----------------------------------
 "~/.zshrc/functions"                                  = { template = "tera", block = '{{ read_file(path=vars.pathdir_snippets ~ "/functions.zsh") }}' }
