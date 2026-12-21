@@ -1,4 +1,4 @@
-#:schema  https://mise.jdx.dev/schema/mise.json
+#:schema https://mise.jdx.dev/schema/mise.json
 # ==============================================================================
 # Shell aliases (set by `mise activate`)
 # ==============================================================================
@@ -40,3 +40,4 @@ ll    = "ls -la"
 msa   = "mise shell-alias"
 co    = "codium"
 ze    = "zed"
+dag   = "dagger"
