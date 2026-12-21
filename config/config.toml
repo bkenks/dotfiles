@@ -9,7 +9,7 @@ pathdir_snippets = "{{config_root}}/.config/mise/snippets"
 
 [env]
 _.path    = ["/Applications/Inkscape.app/Contents/MacOS"]
-WS_EDITOR = "codium"
+WS_EDITOR = "zed"
 
 # ==============================================================================
 # Tools: CLI tools managed by mise
@@ -220,6 +220,7 @@ mbpp  = "mise bootstrap packages prune"
 ll    = "ls -la"
 msa   = "mise shell-alias"
 co    = "codium"
+ze    = "zed"
 
 [tasks."fnox:sync:global"]
 description = "Sync global secrets locally via Fnox"
