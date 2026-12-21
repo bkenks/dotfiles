@@ -8,8 +8,10 @@
 pathdir_snippets = "{{config_root}}/.config/mise/snippets"
 
 [env]
-_.path    = ["/Applications/Inkscape.app/Contents/MacOS"]
-WS_EDITOR = "zed"
+_.path                = ["/Applications/Inkscape.app/Contents/MacOS"]
+WS_EDITOR             = "zed"
+DAGGER_NO_NAG         = 1
+HOMEBREW_NO_ENV_HINTS = 1
 
 # ==============================================================================
 # Tools: CLI tools managed by mise
