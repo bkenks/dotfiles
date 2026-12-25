@@ -63,7 +63,7 @@ gum                           = "latest"
 tombi                         = "latest"
 "go:charm.land/glow/v3"       = "latest"
 dasel                         = "latest"
-dagger = "1.0"
+dagger                        = "1.0"
 
 # ==============================================================================
 # Bootstrap: machine setup (shell, packages, macOS defaults, services)
@@ -169,11 +169,11 @@ exclude = [
 "~/.config/starship.toml"            = { mode = "track" }
 
 # --- ~/.zshrc: inline blocks ---------------------------------------------------
-"~/.zshrc/completions"   = { template = "tera", block = '{{ read_file(path=vars.pathdir_snippets ~ "/completions.zsh") }}' }
-"~/.zshrc/direnv"        = { block = 'eval "$(direnv hook zsh)"' }
-"~/.zshrc/editors"       = { template = "tera", block = '{{ read_file(path=vars.pathdir_snippets ~ "/editors.zsh") }}' }
-"~/.zshrc/fnox"          = { block = 'eval "$(fnox activate zsh)"' }
-"~/.zshrc/duckdb"        = { block = 'export PATH="/Users/briankenkel/.duckdb/cli/latest":$PATH' }
+"~/.zshrc/completions" = { template = "tera", block = '{{ read_file(path=vars.pathdir_snippets ~ "/completions.zsh") }}' }
+"~/.zshrc/direnv"      = { block = 'eval "$(direnv hook zsh)"' }
+"~/.zshrc/editors"     = { template = "tera", block = '{{ read_file(path=vars.pathdir_snippets ~ "/editors.zsh") }}' }
+"~/.zshrc/fnox"        = { block = 'eval "$(fnox activate zsh)"' }
+"~/.zshrc/duckdb"      = { block = 'export PATH="/Users/briankenkel/.duckdb/cli/latest":$PATH' }
 
 # --- ~/.zshrc: blocks from dotfiles-snippets/ ----------------------------------
 "~/.zshrc/functions"                                  = { template = "tera", block = '{{ read_file(path=vars.pathdir_snippets ~ "/functions.zsh") }}' }
