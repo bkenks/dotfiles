@@ -6,13 +6,11 @@
 [shell_alias]
 # --- Quick Actions -------------------------------------------------------------
 fresh    = "nopad fresh"                                     # nopad() lives in snippets/functions.zsh
-# r        = 'exec "$SHELL" -l'
-# c        = "clear"
 h        = "gum filter < $HISTFILE --height 20"
 econf    = "fresh ~/.config"
 essh     = "fresh ~/.ssh"
 hosts    = 'SUDO_EDITOR="codium --wait" sudo -e /etc/hosts'
-sshclean = "ssh -F /dev/null"
+sshclean = "ssh -F none"
 
 # --- CLI Tools -----------------------------------------------------------------
 lssh    = "lazyssh"
