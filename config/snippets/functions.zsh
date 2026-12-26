@@ -22,3 +22,5 @@ qi() {
     --system-prompt "$_QPROMPT" --tools "WebSearch,WebFetch" \
     --strict-mcp-config --disable-slash-commands --model sonnet)
 }
+
+sshport() { ssh-keyscan -T 3 -p "$2" "$1" 2>/dev/null | grep -q . && echo true || echo false; }
