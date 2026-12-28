@@ -184,5 +184,7 @@ exclude = [
 description = "Sync global secrets locally via Fnox"
 run         = "fnox sync --provider sync -g -f"
 
+[settings]
+
 [settings.self_update]
 auto = true
